@@ -5,9 +5,7 @@
 You can fill the format and Edit this page!
 
 ```
-### <rule-name>
-
-<URL>
+### [<rule-name>](<URL>)
 
 Description
 ```
