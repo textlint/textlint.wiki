@@ -1,0 +1,33 @@
+# Collection of textlint rule
+
+## How to add rule?
+
+You can fill the format and Edit this page!
+
+```
+### <rule-name>
+
+<URL>
+
+Description
+```
+
+## Rule List
+
+### [textlint-rule-no-todo](https://github.com/azu/textlint-rule-no-todo)
+
+Check `- [ ]` TODO text.
+
+### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
+
+Specify the maximum `、`(ten) can be used in a sentence.
+(一文に利用できる`、`の数をチェックするルール)
+
+### [textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
+
+This rule provide tech word in japanases checking for web engineer.
+
+### [textlint-rule-no-mix-dearu-desumasu](https://github.com/azu/textlint-rule-no-mix-dearu-desumasu)
+
+JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
+(「ですます」調と「である」調の混在をチェックするルール)
