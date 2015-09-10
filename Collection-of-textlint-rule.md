@@ -1,4 +1,4 @@
-# Collection of textlint rule
+# A Collection of textlint rule
 
 ## How to add rule?
 
@@ -29,3 +29,7 @@ This rule provide tech word in japanases checking for web engineer.
 
 JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
 (「ですます」調と「である」調の混在をチェックするルール)
+
+### [textlint-rule-no-start-duplicated-conjunction](https://github.com/azu/textlint-rule-no-start-duplicated-conjunction "textlint-rule-no-start-duplicated-conjunction")
+
+This rule that check no start with duplicated conjunction.
