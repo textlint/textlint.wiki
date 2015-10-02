@@ -36,7 +36,7 @@ This rule check no start with duplicated conjunction.
 
 ### [textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
 
-This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `rule.yaml`.
+This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `prh.yml`.
 
 ### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
 
