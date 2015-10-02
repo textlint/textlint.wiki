@@ -32,8 +32,12 @@ JapaneseStyle rule that reports errors if the input file contains both â€œdearuâ
 
 ### [textlint-rule-no-start-duplicated-conjunction](https://github.com/azu/textlint-rule-no-start-duplicated-conjunction "textlint-rule-no-start-duplicated-conjunction")
 
-This rule that check no start with duplicated conjunction.
+This rule check no start with duplicated conjunction.
 
 ### [textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
 
 This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `rule.yaml`.
+
+### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
+
+This rule check number of lines > `max`. 
