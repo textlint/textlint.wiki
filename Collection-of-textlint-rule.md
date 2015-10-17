@@ -41,3 +41,9 @@ This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") che
 ### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
 
 This rule check number of lines > `max`. 
+
+## Plugin List
+
+### [textlint-plugin-JTF-style](https://github.com/azu/textlint-plugin-JTF-style "textlint-plugin-JTF-style")
+
+This plugin provide [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）") rules.
