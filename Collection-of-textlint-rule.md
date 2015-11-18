@@ -54,6 +54,6 @@ This plugin provide [JTF日本語標準スタイルガイド（翻訳用）](htt
 
 ## Processor Plugin List
 
-## [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
+### [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
 
 Add HTML support
