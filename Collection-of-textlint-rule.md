@@ -42,8 +42,18 @@ This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") che
 
 This rule check number of lines > `max`. 
 
+### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
+
+limit Maximum Length of Sentence.
+
 ## Plugin List
 
 ### [textlint-plugin-JTF-style](https://github.com/azu/textlint-plugin-JTF-style "textlint-plugin-JTF-style")
 
 This plugin provide [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）") rules.
+
+## Processor Plugin List
+
+## [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
+
+Add HTML support
