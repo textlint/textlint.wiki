@@ -46,6 +46,10 @@ This rule check number of lines > `max`.
 
 limit Maximum Length of Sentence.
 
+### [textlint-rule-no-dropping-the-ra](https://github.com/azu/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
+
+[JP] ら抜き言葉か使われてないかをチェックするルール
+
 ## Plugin List
 
 ### [textlint-plugin-JTF-style](https://github.com/azu/textlint-plugin-JTF-style "textlint-plugin-JTF-style")
