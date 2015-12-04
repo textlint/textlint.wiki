@@ -96,3 +96,38 @@ This plugin provide [JTF日本語標準スタイルガイド（翻訳用）](htt
 ### [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
 
 Add HTML support
+
+## Rule Helper library
+
+Help to create rule
+
+### Global
+
+#### [textlint-util-to-string](https://www.npmjs.com/package/textlint-util-to-string "textlint-util-to-string")
+
+The util convert `Paragraph` Node to text with SourceMap.
+
+#### [sentence-splitter](https://www.npmjs.com/package/sentence-splitter "sentence-splitter")
+
+split {japanese, english} text into sentences.
+
+#### [Constellation/structured-source](https://github.com/Constellation/structured-source "Constellation/structured-source")
+
+Provides StructuredSource and functionality for converting range and loc vice versa.
+
+### For Japanese
+
+#### [kuromoji.js](https://github.com/takuyaa/kuromoji.js "kuromoji.js")
+
+JavaScript implementation of Japanese morphological analyzer.(形態素解析器)
+
+#### [kuromojin](https://github.com/azu/kuromojin "kuromojin")
+
+Provide a high level wrapper for [kuromoji.js](https://github.com/takuyaa/kuromoji.js "kuromoji.js").
+
+- Promise API
+- Cache System
+
+#### [azu/analyze-desumasu-dearu](https://github.com/azu/analyze-desumasu-dearu "azu/analyze-desumasu-dearu")
+
+文の敬体(ですます調)、常体(である調)を解析するライブラリ
