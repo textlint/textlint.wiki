@@ -5,50 +5,70 @@
 You can fill the format and Edit this page!
 
 ```
-### [<rule-name>](<URL>)
+#### [<rule-name>](<URL>)
 
 Description
 ```
 
 ## Rule List
 
-### [textlint-rule-no-todo](https://github.com/azu/textlint-rule-no-todo)
+### For global
+
+#### [textlint-rule-no-todo](https://github.com/azu/textlint-rule-no-todo)
 
 Check `- [ ]` TODO text.
 
-### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
+#### [textlint-rule-no-start-duplicated-conjunction](https://github.com/azu/textlint-rule-no-start-duplicated-conjunction "textlint-rule-no-start-duplicated-conjunction")
+
+This rule check no start with duplicated conjunction.
+
+#### [textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
+
+This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `prh.yml`.
+
+#### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
+
+This rule check number of lines > `max`.
+
+#### [textlint-rule-ng-word](https://www.npmjs.com/package/textlint-rule-ng-word "textlint-rule-ng-word")
+
+Check NG words. Set Ng words to options.
+
+### For Japanese
+
+#### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
 
 Specify the maximum `、`(ten) can be used in a sentence.
 (一文に利用できる`、`の数をチェックするルール)
 
-### [textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
+#### [textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
 
 This rule provide tech word in japanases checking for web engineer.
 
-### [textlint-rule-no-mix-dearu-desumasu](https://github.com/azu/textlint-rule-no-mix-dearu-desumasu)
+#### [textlint-rule-no-mix-dearu-desumasu](https://github.com/azu/textlint-rule-no-mix-dearu-desumasu)
 
 JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
-(「ですます」調と「である」調の混在をチェックするルール)
+(「ですます」調と「である」調の混在をチェックするルール) 
 
-### [textlint-rule-no-start-duplicated-conjunction](https://github.com/azu/textlint-rule-no-start-duplicated-conjunction "textlint-rule-no-start-duplicated-conjunction")
-
-This rule check no start with duplicated conjunction.
-
-### [textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
-
-This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `prh.yml`.
-
-### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
-
-This rule check number of lines > `max`. 
-
-### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
+#### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
 limit Maximum Length of Sentence.
 
-### [textlint-rule-no-dropping-the-ra](https://github.com/azu/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
+#### [textlint-rule-no-dropping-the-ra](https://github.com/azu/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
 
-[JP] ら抜き言葉か使われてないかをチェックするルール
+ら抜き言葉か使われてないかをチェックするルール
+
+#### [textlint-rule-ja-yahoo-kousei](https://www.npmjs.com/package/textlint-rule-ja-yahoo-kousei "textlint-rule-ja-yahoo-kousei")
+
+Yahooの校正APIを叩くtextlintのルール
+
+#### [textlint-rule-max-appearence-count-of-words](https://www.npmjs.com/package/textlint-rule-max-appearence-count-of-words "textlint-rule-max-appearence-count-of-words")
+
+段落内の単語の出現回数をチェックします。内部的にはkuromoji.jsを使用しています。
+
+#### [textlint-rule-max-length-of-title](https://www.npmjs.com/package/textlint-rule-max-length-of-title "textlint-rule-max-length-of-title")
+
+タイトルの文字数をチェック
 
 ## Plugin List
 
