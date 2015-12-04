@@ -131,3 +131,7 @@ Provide a high level wrapper for [kuromoji.js](https://github.com/takuyaa/kuromo
 #### [azu/analyze-desumasu-dearu](https://github.com/azu/analyze-desumasu-dearu "azu/analyze-desumasu-dearu")
 
 文の敬体(ですます調)、常体(である調)を解析するライブラリ
+
+#### [sorted-joyo-kanji](https://www.npmjs.com/package/sorted-joyo-kanji "sorted-joyo-kanji")
+
+常用漢字一覧
