@@ -34,6 +34,8 @@ This rule check number of lines > `max`.
 
 Check NG words. Set Ng words to options.
 
+----------------------------------------------------
+
 ### For Japanese
 
 #### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
@@ -49,6 +51,10 @@ This rule provide tech word in japanases checking for web engineer.
 
 JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
 (「ですます」調と「である」調の混在をチェックするルール) 
+
+#### [textlint-rule-no-doubled-joshi](https://github.com/azu/textlint-rule-no-doubled-joshi "textlint-rule-no-doubled-joshi")
+
+文中に同じ助詞が複数出てくるのをチェックするtextlintルール
 
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
@@ -69,6 +75,15 @@ Yahooの校正APIを叩くtextlintのルール
 #### [textlint-rule-max-length-of-title](https://www.npmjs.com/package/textlint-rule-max-length-of-title "textlint-rule-max-length-of-title")
 
 タイトルの文字数をチェック
+
+#### [textlint-rule-incremental-headers](https://github.com/matsu-chara/textlint-rule-incremental-headers "matsu-chara/textlint-rule-incremental-headers")
+
+次の3つの規則を検査します。
+
+- ページの始まりの見出しは#(h1)から始まる。
+- ページの始まり以外の見出しで#(h1)が使われていない。(##, ###,...を利用する。)
+- 見出しの深さ(h1, h2, h3など)は必ず１つずつ増加する。(h1, h3のように急に深くならない)
+
 
 ## Plugin List
 
