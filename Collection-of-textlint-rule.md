@@ -56,6 +56,10 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 文中に同じ助詞が複数出てくるのをチェックするtextlintルール
 
+#### [textlint-rule-no-double-negative-ja](https://github.com/azu/textlint-rule-no-double-negative-ja "textlint-rule-no-double-negative-ja")
+
+二重否定をチェックするルール
+
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
 limit Maximum Length of Sentence.
