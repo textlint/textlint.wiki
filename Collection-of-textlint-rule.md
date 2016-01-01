@@ -47,6 +47,10 @@ Specify the maximum `、`(ten) can be used in a sentence.
 
 This rule provide tech word in japanases checking for web engineer.
 
+#### [textlint-rule-web-plus-db](https://github.com/azu/textlint-rule-web-plus-db "textlint-rule-web-plus-db")
+
+[inao/WEB+DB PRESS用語統一ルール](https://gist.github.com/inao/f55e8232e150aee918b9 "inao/WEB+DB PRESS用語統一ルール")を元に表記揺れをチェックするルール。
+
 #### [textlint-rule-no-mix-dearu-desumasu](https://github.com/azu/textlint-rule-no-mix-dearu-desumasu)
 
 JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
