@@ -34,7 +34,7 @@ This rule check number of lines > `max`.
 
 Check NG words. Set Ng words to options.
 
-### [textlint-rule-sjsj](https://github.com/azu/textlint-rule-sjsj "azu/textlint-rule-sjsj")
+#### [textlint-rule-sjsj](https://github.com/azu/textlint-rule-sjsj "azu/textlint-rule-sjsj")
 
 Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/HugoGiraudel/SJSJ "HugoGiraudel/SJSJ")
 
