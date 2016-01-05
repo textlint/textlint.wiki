@@ -97,11 +97,23 @@ Yahooの校正APIを叩くtextlintのルール
 - 見出しの深さ(h1, h2, h3など)は必ず１つずつ増加する。(h1, h3のように急に深くならない)
 
 
-## Plugin List
+## Preset List
 
-### [textlint-plugin-JTF-style](https://github.com/azu/textlint-plugin-JTF-style "textlint-plugin-JTF-style")
+### English
 
-This plugin provide [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）") rules.
+Welcome to write!
+
+### Japanese
+
+#### [textlint-rule-preset-JTF-style](https://github.com/azu/textlint-rule-preset-JTF-style "textlint-rule-preset-JTF-style")
+
+[JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）")に従ったルールでチェックできるプリセット。
+
+#### [textlint-rule-preset-japanese](https://github.com/azu/textlint-rule-preset-japanese "textlint-rule-preset-japanese")
+
+入門向け日本語のプリセット
+
+- [ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch](http://efcl.info/2015/12/30/textlint-preset/ "ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch")
 
 ## Processor Plugin List
 
