@@ -38,7 +38,9 @@ Check NG words. Set Ng words to options.
 
 Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/HugoGiraudel/SJSJ "HugoGiraudel/SJSJ")
 
-----------------------------------------------------
+### for English
+
+Welcome to Add!
 
 ### For Japanese
 
