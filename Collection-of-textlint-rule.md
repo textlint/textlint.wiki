@@ -40,7 +40,9 @@ Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/Hug
 
 ### for English
 
-Welcome to Add!
+#### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
+
+Check use of unexpanded acronym.
 
 ### For Japanese
 
