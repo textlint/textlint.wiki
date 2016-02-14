@@ -48,6 +48,10 @@ Check use of unexpanded acronym.
 
 Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 
+#### [textlint-rule-alex: textlint rule for alex](https://github.com/azu/textlint-rule-alex "azu/textlint-rule-alex: textlint rule for alex")
+
+Alex helps you find gender favouring, polarising, race related, religion inconsiderate, or other unequal phrasing.
+
 ### For Japanese
 
 #### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
