@@ -44,7 +44,7 @@ Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/Hug
 
 Check use of unexpanded acronym.
 
-#### [textlint-rule-rousseau: textlint rule check english sentence using rousseau](https://github.com/azu/textlint-rule-rousseau "azu/textlint-rule-rousseau: textlint rule check english sentence using rousseau")
+#### [textlint-rule-rousseau](https://github.com/azu/textlint-rule-rousseau "azu/textlint-rule-rousseau: textlint rule check english sentence using rousseau")
 
 Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 
