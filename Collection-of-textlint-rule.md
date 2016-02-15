@@ -133,6 +133,10 @@ Welcome to write!
 
 Add HTML support
 
+### [textlint-plugin-review](https://github.com/orangain/textlint-plugin-review "textlint-plugin-review")
+
+Add Re:VIEW support
+
 ## Rule Helper library
 
 Help to create rule
