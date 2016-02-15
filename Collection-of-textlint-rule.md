@@ -48,7 +48,7 @@ Check use of unexpanded acronym.
 
 Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 
-#### [textlint-rule-alex: textlint rule for alex](https://github.com/azu/textlint-rule-alex "azu/textlint-rule-alex: textlint rule for alex")
+#### [textlint-rule-alex](https://github.com/azu/textlint-rule-alex "azu/textlint-rule-alex: textlint rule for alex")
 
 [Alex](http://alexjs.com/) helps you find gender favouring, polarising, race related, religion inconsiderate, or other unequal phrasing.
 
