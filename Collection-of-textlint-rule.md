@@ -82,11 +82,19 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
-limit Maximum Length of Sentence.
+センテンスの文字数をチェックするルール
 
 #### [textlint-rule-no-dropping-the-ra](https://github.com/azu/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
 
 ら抜き言葉か使われてないかをチェックするルール
+
+#### [textlint-rule-no-doubled-conjunctive-particle-ga](https://github.com/takahashim/textlint-rule-no-doubled-conjunctive-particle-ga "textlint-rule-no-doubled-conjunctive-particle-ga")
+
+> 逆接の接続助詞「が」は、特に否定の意味ではなくても安易に使われてしまいがちです。これが同一文中に複数回出現していないかどうかをチェックするためのtextlintルールです。
+
+#### [textlint-rule-no-doubled-conjunction](https://github.com/takahashim/textlint-rule-no-doubled-conjunction "textlint-rule-no-doubled-conjunction")
+
+> 同じ接続詞が連続して出現していないかどうかをチェックするためのtextlintルールです。
 
 #### [textlint-rule-ja-yahoo-kousei](https://www.npmjs.com/package/textlint-rule-ja-yahoo-kousei "textlint-rule-ja-yahoo-kousei")
 
