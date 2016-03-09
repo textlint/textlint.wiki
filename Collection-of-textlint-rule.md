@@ -11,7 +11,7 @@ Description
 
 ```
 
-Note: ✔ is fixable mark. Some rules are fixable using the `--fi`x command line flag.
+Note: ✔ is fixable mark. Some rules are fixable using the `--fix` command line flag.
 
 ## Rule List
 
