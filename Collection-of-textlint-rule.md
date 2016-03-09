@@ -8,7 +8,10 @@ You can fill the format and Edit this page!
 #### [<rule-name>](<URL>)
 
 Description
+
 ```
+
+Note: ✔ is fixable mark. Some rules are fixable using the `--fi`x command line flag.
 
 ## Rule List
 
@@ -22,7 +25,7 @@ Check `- [ ]` TODO text.
 
 This rule check no start with duplicated conjunction.
 
-#### [textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
+#### ✔[textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
 
 This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `prh.yml`.
 
@@ -59,7 +62,7 @@ Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 Specify the maximum `、`(ten) can be used in a sentence.
 (一文に利用できる`、`の数をチェックするルール)
 
-#### [textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
+#### ✓[textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
 
 This rule provide tech word in japanases checking for web engineer.
 
@@ -139,7 +142,7 @@ Welcome to write!
 
 ### Japanese
 
-#### [textlint-rule-preset-JTF-style](https://github.com/azu/textlint-rule-preset-JTF-style "textlint-rule-preset-JTF-style")
+#### ✔[textlint-rule-preset-JTF-style](https://github.com/azu/textlint-rule-preset-JTF-style "textlint-rule-preset-JTF-style")
 
 [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）")に従ったルールでチェックできるプリセット。
 
