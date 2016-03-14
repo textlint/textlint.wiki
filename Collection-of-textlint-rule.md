@@ -55,6 +55,10 @@ Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 
 [Alex](http://alexjs.com/) helps you find gender favouring, polarising, race related, religion inconsiderate, or other unequal phrasing.
 
+#### ✔[textlint-rule-common-misspellings](https://github.com/io-monad/textlint-rule-common-misspellings "io-monad/textlint-rule-common-misspellings: textlint rule to check common misspellings")
+
+Check common misspellings from [Wikipedia: Lists of common misspellings](https://en.wikipedia.org/wiki/Wikipedia:Lists_of_common_misspellings).
+
 ### For Japanese
 
 #### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
