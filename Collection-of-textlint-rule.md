@@ -41,6 +41,10 @@ Check NG words. Set Ng words to options.
 
 Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/HugoGiraudel/SJSJ "HugoGiraudel/SJSJ")
 
+#### [textlint-rule-no-dead-link](https://github.com/nodaguti/textlint-rule-no-dead-link "nodaguti/textlint-rule-no-dead-link: textlint rule to check if all links are alive.")
+
+Check if all links are available or not.
+
 ### for English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
@@ -58,6 +62,18 @@ Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 #### ✔[textlint-rule-common-misspellings](https://github.com/io-monad/textlint-rule-common-misspellings "io-monad/textlint-rule-common-misspellings: textlint rule to check common misspellings")
 
 Check common misspellings from [Wikipedia: Lists of common misspellings](https://en.wikipedia.org/wiki/Wikipedia:Lists_of_common_misspellings).
+
+#### ✔[textlint-rule-ginger](https://github.com/nodaguti/textlint-rule-ginger "nodaguti/textlint-rule-ginger: textlint rule to check your English grammar with Ginger Proofreading")
+
+Proofreading with [Ginger Proof Reader](http://www.gingersoftware.com/proofreading). It checks misspellings and grammatical errors.
+
+#### ✔[textlint-rule-spellchecker](https://github.com/nodaguti/textlint-rule-spellchecker "nodaguti/textlint-rule-spellchecker: textlint rule to check spellings with native spellchecker")
+
+Check spellings with native spellchecker, i.e. [NSSpellChecker](https://developer.apple.com/library/mac/#documentation/cocoa/reference/ApplicationKit/Classes/NSSpellChecker_Class/Reference/Reference.html), [Hunspell](http://hunspell.sourceforge.net/), or the [Windows 8 Spell Check API](https://msdn.microsoft.com/en-us/library/windows/desktop/hh869853(v=vs.85).aspx), depending on your platform.
+
+#### [textlint-rule-write-good](https://github.com/nodaguti/textlint-rule-write-good "nodaguti/textlint-rule-write-good: textlint rule to check your English styles with write-good")
+
+Proofreading with [btford/write-good](https://github.com/btford/write-good "btford/write-good: Naive linter for English prose"). "write good" is a "naive linter for English prose for developers who can't write good and wanna learn to do other stuff good too."
 
 ### For Japanese
 
