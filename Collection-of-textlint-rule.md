@@ -200,6 +200,12 @@ split {japanese, english} text into sentences.
 
 Provides StructuredSource and functionality for converting range and loc vice versa.
 
+#### [Unist node utilties](https://github.com/wooorm/unist#unist-node-utilties "Unist node utilties")
+
+[Unist](https://github.com/wooorm/unist#unist-node-utilties "Unist") is Universal Syntax Tree.
+[TxtAST interface](https://github.com/textlint/textlint/blob/master/docs/txtnode.md "TxtAST interface") of textlint have a minimum of compatibility for unist.
+
+Maybe, Unist node utilties can used in textlint's rule.
 ### For Japanese
 
 #### [kuromoji.js](https://github.com/takuyaa/kuromoji.js "kuromoji.js")
