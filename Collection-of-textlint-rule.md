@@ -206,6 +206,11 @@ Provides StructuredSource and functionality for converting range and loc vice ve
 [TxtAST interface](https://github.com/textlint/textlint/blob/master/docs/txtnode.md "TxtAST interface") of textlint have a minimum of compatibility for unist.
 
 Maybe, Unist node utilties can used in textlint's rule.
+
+#### [unist-util-map](https://github.com/azu/unist-util-map "unist-util-map")
+
+>  Create a new Unist tree with all nodes that mapped by the provided function. 
+
 ### For Japanese
 
 #### [kuromoji.js](https://github.com/takuyaa/kuromoji.js "kuromoji.js")
