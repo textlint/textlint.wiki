@@ -45,7 +45,7 @@ Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/Hug
 
 Check if all links are available or not.
 
-### for English
+### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
 
