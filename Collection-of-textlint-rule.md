@@ -75,6 +75,12 @@ Check spellings with native spellchecker, i.e. [NSSpellChecker](https://develope
 
 Proofreading with [btford/write-good](https://github.com/btford/write-good "btford/write-good: Naive linter for English prose"). "write good" is a "naive linter for English prose for developers who can't write good and wanna learn to do other stuff good too."
 
+#### [textlint-rule-en-max-word-count](https://github.com/azu/textlint-rule-en-max-word-count "textlint-rule-en-max-word-count")
+
+> textlint rule that specify the maximum word count of a sentence.
+
+It is a example of [Advanced: Paragraph rule](https://github.com/textlint/textlint/blob/master/docs/rule-advanced.md "Advanced: Paragraph rule") in textlint's documents.
+
 ### For Japanese
 
 #### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
