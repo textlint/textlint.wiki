@@ -188,6 +188,10 @@ Add HTML support
 
 Add Re:VIEW support
 
+### [textlint-plugin-rst](https://github.com/jimo1001/textlint-plugin-rst "textlint-plugin-rst")
+
+Add reStructuredText(`*.rst`) support
+
 ## Rule Helper library
 
 Help to create rule
