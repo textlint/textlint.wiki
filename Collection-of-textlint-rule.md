@@ -45,6 +45,10 @@ Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/Hug
 
 Check if all links are available or not.
 
+#### ✔[textlint-rule-editorconfig](https://github.com/arrowrowe/textlint-rule-editorconfig "arrowrowe/textlint-rule-editorconfig")
+
+Check if all files follow [EditorConfig](http://editorconfig.org/)'s configurations.
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
