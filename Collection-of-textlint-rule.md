@@ -33,6 +33,10 @@ This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") che
 
 This rule check number of lines > `max`.
 
+#### [textlint-rule-max-comma](https://github.com/azu/textlint-rule-max-comma "textlint-rule-max-comma")
+
+Limit maximum comma(,) count of sentence.
+
 #### [textlint-rule-ng-word](https://www.npmjs.com/package/textlint-rule-ng-word "textlint-rule-ng-word")
 
 Check NG words. Set Ng words to options.
