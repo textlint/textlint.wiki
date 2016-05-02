@@ -53,6 +53,10 @@ Check if all links are available or not.
 
 Check if all files follow [EditorConfig](http://editorconfig.org/)'s configurations.
 
+#### [textlint-rule-report-node-types](https://github.com/textlint/textlint-rule-report-node-types "textlint-rule-report-node-types")
+
+Report error by node's type for debugging.
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
