@@ -200,6 +200,10 @@ Add Re:VIEW support
 
 Add reStructuredText(`*.rst`) support
 
+### [textlint-plugin-satsuki](https://github.com/7pairs/textlint-plugin-satsuki "textlint-plugin-satsuki")
+
+Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
+
 ## Rule Helper library
 
 Help to create rule
