@@ -37,6 +37,10 @@ This rule check number of lines > `max`.
 
 Limit maximum comma(,) count of sentence.
 
+#### [textlint-rule-no-exclamation-question-mark](https://github.com/azu/textlint-rule-no-exclamation-question-mark "textlint-rule-no-exclamation-question-mark")
+
+Disallow exclamation and question mark.
+
 #### [textlint-rule-ng-word](https://www.npmjs.com/package/textlint-rule-ng-word "textlint-rule-ng-word")
 
 Check NG words. Set Ng words to options.
