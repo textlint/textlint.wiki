@@ -125,6 +125,10 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 二重否定をチェックするルール
 
+#### [textlint-rule-no-hankaku-kana](https://github.com/azu/textlint-rule-no-hankaku-kana "textlint-rule-no-hankaku-kana")
+
+半角カタカナの使用を禁止するルール
+
 #### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
 
 UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
