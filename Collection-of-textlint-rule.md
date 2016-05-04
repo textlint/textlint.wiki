@@ -104,7 +104,7 @@ It is a example of [Advanced: Paragraph rule](https://github.com/textlint/textli
 Specify the maximum `、`(ten) can be used in a sentence.
 (一文に利用できる`、`の数をチェックするルール)
 
-#### ✓[textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
+#### ✔[textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
 
 This rule provide tech word in japanases checking for web engineer.
 
@@ -124,6 +124,10 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 #### [textlint-rule-no-double-negative-ja](https://github.com/azu/textlint-rule-no-double-negative-ja "textlint-rule-no-double-negative-ja")
 
 二重否定をチェックするルール
+
+#### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
+
+UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
 
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
