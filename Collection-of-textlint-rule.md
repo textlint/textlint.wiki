@@ -104,6 +104,10 @@ It is a example of [Advanced: Paragraph rule](https://github.com/textlint/textli
 Specify the maximum `、`(ten) can be used in a sentence.
 (一文に利用できる`、`の数をチェックするルール)
 
+#### [textlint-rule-max-kanji-continuous-len](https://github.com/azu/textlint-rule-max-kanji-continuous-len "textlint-rule-max-kanji-continuous-len")
+
+漢字が連続できる最大文字数を制限するルール
+
 #### ✔[textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
 
 This rule provide tech word in japanases checking for web engineer.
