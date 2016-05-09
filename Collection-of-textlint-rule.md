@@ -220,6 +220,10 @@ Add Re:VIEW support
 
 Add reStructuredText(`*.rst`) support
 
+### [textlint-plugin-asciidoc-loose](https://github.com/azu/textlint-plugin-asciidoc-loose "textlint-plugin-asciidoc-loose")
+
+Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http://asciidoctor.org/ "Asciidoctor") **loose** support.
+
 ### [textlint-plugin-satsuki](https://github.com/7pairs/textlint-plugin-satsuki "textlint-plugin-satsuki")
 
 Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
