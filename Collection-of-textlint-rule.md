@@ -47,7 +47,7 @@ Check NG words. Set Ng words to options.
 
 #### [textlint-rule-sjsj](https://github.com/azu/textlint-rule-sjsj "azu/textlint-rule-sjsj")
 
-Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/HugoGiraudel/SJSJ "HugoGiraudel/SJSJ")
+Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/HugoGiraudel/SJSJ "HugoGiraudel/SJSJ"). It is joke rule :)
 
 #### [textlint-rule-no-dead-link](https://github.com/nodaguti/textlint-rule-no-dead-link "nodaguti/textlint-rule-no-dead-link: textlint rule to check if all links are alive.")
 
