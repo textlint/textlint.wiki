@@ -110,7 +110,7 @@ Specify the maximum `、`(ten) can be used in a sentence.
 
 #### ✔[textlint-rule-spellcheck-tech-word](https://github.com/azu/textlint-rule-spellcheck-tech-word)
 
-This rule provide tech word in japanases checking for web engineer.
+JavaScript関連の用語を辞書を元にチェックする日本語向けのルールです。
 
 #### [textlint-rule-web-plus-db](https://github.com/azu/textlint-rule-web-plus-db "textlint-rule-web-plus-db")
 
@@ -136,6 +136,10 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 #### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
 
 UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
+
+#### [textlint-rule-ja-no-weak-phrase](https://github.com/textlint-ja/textlint-rule-ja-no-weak-phrase "textlint-rule-ja-no-weak-phrase")
+
+"〜かもしれない" のような弱い表現の利用を禁止するルール
 
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
