@@ -238,6 +238,11 @@ Help to create rule
 
 ### Global
 
+#### [textlint-rule-helper](https://github.com/textlint/textlint-rule-helper "textlint-rule-helper")
+
+This util provide `RuleHelper` and `IgnoreNodeManger`.
+These help you to avoid unexpected result reported by rule.
+
 #### [textlint-util-to-string](https://www.npmjs.com/package/textlint-util-to-string "textlint-util-to-string")
 
 The util convert `Paragraph` Node to text with SourceMap.
