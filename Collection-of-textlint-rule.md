@@ -141,6 +141,10 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 
 "〜かもしれない" のような弱い表現の利用を禁止するルール
 
+#### [textlint-rule-ja-no-abusage](https://github.com/textlint-ja/textlint-rule-ja-no-abusage "textlint-rule-ja-no-abusage")
+
+よくある日本語の誤用をチェックするルール
+
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
 センテンスの文字数をチェックするルール
