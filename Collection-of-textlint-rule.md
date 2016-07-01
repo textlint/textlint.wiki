@@ -161,6 +161,10 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 
 > 同じ接続詞が連続して出現していないかどうかをチェックするためのtextlintルールです。
 
+#### [textlint-rule-ja-no-mixed-period](https://github.com/textlint-ja/textlint-rule-ja-no-mixed-period "textlint-rule-ja-no-mixed-period")
+
+文末の句点記号(。)の統一 と 抜けをチェックするtextlintルールです。
+
 #### [textlint-rule-ja-yahoo-kousei](https://www.npmjs.com/package/textlint-rule-ja-yahoo-kousei "textlint-rule-ja-yahoo-kousei")
 
 Yahooの校正APIを叩くtextlintのルール
