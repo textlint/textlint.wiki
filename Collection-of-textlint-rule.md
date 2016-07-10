@@ -155,11 +155,11 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 
 #### [textlint-rule-no-doubled-conjunctive-particle-ga](https://github.com/takahashim/textlint-rule-no-doubled-conjunctive-particle-ga "textlint-rule-no-doubled-conjunctive-particle-ga")
 
-> 逆接の接続助詞「が」は、特に否定の意味ではなくても安易に使われてしまいがちです。これが同一文中に複数回出現していないかどうかをチェックするためのtextlintルールです。
+逆接の接続助詞「が」は、特に否定の意味ではなくても安易に使われてしまいがちです。これが同一文中に複数回出現していないかどうかをチェックするためのtextlintルールです。
 
 #### [textlint-rule-no-doubled-conjunction](https://github.com/takahashim/textlint-rule-no-doubled-conjunction "textlint-rule-no-doubled-conjunction")
 
-> 同じ接続詞が連続して出現していないかどうかをチェックするためのtextlintルールです。
+同じ接続詞が連続して出現していないかどうかをチェックするためのtextlintルールです。
 
 #### [textlint-rule-ja-no-mixed-period](https://github.com/textlint-ja/textlint-rule-ja-no-mixed-period "textlint-rule-ja-no-mixed-period")
 
