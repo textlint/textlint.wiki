@@ -216,6 +216,19 @@ Welcome to write!
 
 [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）")に従ったルールでチェックできるプリセット。
 
+#### ✔[textlint-rule-spacing](https://github.com/textlint-ja/textlint-rule-spacing "textlint-rule-spacing")
+
+半角/全角スペースについてのルールプリセット。
+次のようなルールがまとめられたもので、それぞれのルールを個別にインストールすることもできます。
+
+- 半角文字と全角文字の間のスペースの有無
+- インラインコードの周りにスペースの有無
+- 全角文字同士の間のスペースの有無
+- カタカナ語間の区切り文字
+- かっこの外側、内側のスペースの有無
+- 感嘆符後のスペースの有無
+- 疑問符後のスペースの有無
+
 #### [textlint-rule-preset-japanese](https://github.com/azu/textlint-rule-preset-japanese "textlint-rule-preset-japanese")
 
 入門向け日本語のプリセット
