@@ -235,6 +235,29 @@ Welcome to write!
 
 - [ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch](http://efcl.info/2015/12/30/textlint-preset/ "ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch")
 
+## Filter rule
+
+### [textlint-filter-rule-whitelist](https://github.com/textlint/textlint-filter-rule-whitelist "textlint-filter-rule-whitelist")
+
+Filter any word by white list.
+
+### [textlint-filter-rule-comments](https://github.com/textlint/textlint-filter-rule-comments "textlint-filter-rule-comments")
+
+Filter error using comments directive.
+
+```
+<!-- textlint-disable -->
+
+This is ignored text by rule.
+Disables all rules between comments
+
+<!-- textlint-enable -->
+```
+
+### [textlint-filter-rule-node-types](https://github.com/textlint/textlint-filter-rule-node-types "textlint-filter-rule-node-types")
+
+Filter error by node type.
+
 ## Processor Plugin List
 
 ### [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
