@@ -61,6 +61,10 @@ Check if all files follow [EditorConfig](http://editorconfig.org/)'s configurati
 
 Report error by node's type for debugging.
 
+#### [textlint-rule-no-empty-section](https://github.com/azu/textlint-rule-no-empty-section "textlint-rule-no-empty-section")
+
+Check empty section.
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
@@ -298,6 +302,10 @@ The util convert `Paragraph` Node to text with SourceMap.
 #### [sentence-splitter](https://www.npmjs.com/package/sentence-splitter "sentence-splitter")
 
 split {japanese, english} text into sentences.
+
+#### [select-section](https://github.com/azu/text-testing/tree/master/packages/select-section "select-section")
+
+create section from document node.
 
 #### [Constellation/structured-source](https://github.com/Constellation/structured-source "Constellation/structured-source")
 
