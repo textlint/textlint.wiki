@@ -292,7 +292,7 @@ Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
 
 Help to create rule.
 
-### Eviroments
+### Enviroments
 
 #### [textlint/create-textlint-rule](https://github.com/textlint/create-textlint-rule)
 
