@@ -288,9 +288,22 @@ Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http
 
 Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
 
-## Rule Helper library
+## Rule Helper
 
-Help to create rule
+Help to create rule.
+
+### Eviroments
+
+#### [textlint/create-textlint-rule](https://github.com/textlint/create-textlint-rule)
+
+Scaffolding command line tool.
+It create textlint rule project with no configuration.
+It is similar with [create-react-app](https://github.com/facebookincubator/create-react-app).
+
+#### [textlint/textlint-scripts](https://github.com/textlint/textlint-scripts)
+
+textlint npm-run-scripts CLI help to create textlint rule.
+It contains build and test scripts.
 
 ### Global
 
@@ -338,6 +351,18 @@ Provide a high level wrapper for [kuromoji.js](https://github.com/takuyaa/kuromo
 
 - Promise API
 - Cache System
+
+#### [morpheme-match](https://github.com/azu/morpheme-match "morpheme-match")
+
+kuromojinのtoken同士を比較して、 形態素解析結果を元にしたtoken辞書による比較を行うライブラリです。
+Websiteで形態素解析結果をリアルタイムに見ることができます。
+
+- Website: [morpheme-match](https://azu.github.io/morpheme-match/ "morpheme-match")
+
+#### [morpheme-match-all](https://github.com/azu/morpheme-match-all "azu/morpheme-match-all: A wrapper of morpheme-match API. Match all kuromoji&#39;s tokens.")
+
+A wrapper of morpheme-match API. Match all kuromoji's tokens.
+kuromojinのtoken同士を比較して、 形態素解析結果を元にしたtoken辞書による比較を行うライブラリです。
 
 #### [azu/analyze-desumasu-dearu](https://github.com/azu/analyze-desumasu-dearu "azu/analyze-desumasu-dearu")
 
