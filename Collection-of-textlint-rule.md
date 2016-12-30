@@ -65,7 +65,7 @@ Report error by node's type for debugging.
 
 Check empty section.
 
-#### [textlint-rule-date-weekday-mismatch](https://github.com/azu/textlint-rule-date-weekday-mismatch "textlint-rule-date-weekday-mismatch")
+#### ✔[textlint-rule-date-weekday-mismatch](https://github.com/azu/textlint-rule-date-weekday-mismatch "textlint-rule-date-weekday-mismatch")
 
 textlint rule that found mismatch between date and weekday.
 
