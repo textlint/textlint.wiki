@@ -65,6 +65,10 @@ Report error by node's type for debugging.
 
 Check empty section.
 
+#### [textlint-rule-date-weekday-mismatch](https://github.com/azu/textlint-rule-date-weekday-mismatch "textlint-rule-date-weekday-mismatch")
+
+textlint rule that found mismatch between date and weekday.
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
@@ -156,6 +160,10 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
 センテンスの文字数をチェックするルール
+
+#### [textlint-rule-first-sentence-length](https://github.com/azu/textlint-rule-first-sentence-length "textlint-rule-first-sentence-length")
+
+セクションの**最初**のセンテンスの文字数をチェックするルール
 
 #### [textlint-rule-no-dropping-the-ra](https://github.com/azu/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
 
