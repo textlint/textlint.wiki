@@ -27,7 +27,7 @@ This rule check no start with duplicated conjunction.
 
 #### ✔[textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
 
-This rule is for [vvakame/prh](https://github.com/vvakame/prh "vvakame/prh") check the spell with `prh.yml`.
+This rule is for [vvakame/prh](https://github.com/prh/prh "vvakame/prh") check the spell with `prh.yml`.
 
 #### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
 
@@ -93,7 +93,7 @@ Proofreading with [Ginger Proof Reader](http://www.gingersoftware.com/proofreadi
 
 #### ✔[textlint-rule-spellchecker](https://github.com/nodaguti/textlint-rule-spellchecker "nodaguti/textlint-rule-spellchecker: textlint rule to check spellings with native spellchecker")
 
-Check spellings with native spellchecker, i.e. [NSSpellChecker](https://developer.apple.com/library/mac/#documentation/cocoa/reference/ApplicationKit/Classes/NSSpellChecker_Class/Reference/Reference.html), [Hunspell](http://hunspell.sourceforge.net/), or the [Windows 8 Spell Check API](https://msdn.microsoft.com/en-us/library/windows/desktop/hh869853(v=vs.85).aspx), depending on your platform.
+Check spellings with native spellchecker, i.e. [NSSpellChecker](https://developer.apple.com/library/mac/#documentation/cocoa/reference/ApplicationKit/Classes/NSSpellChecker_Class/Reference/Reference.html), [Hunspell](http://hunspell.github.io/), or the [Windows 8 Spell Check API](https://msdn.microsoft.com/en-us/library/windows/desktop/hh869853(v=vs.85).aspx), depending on your platform.
 
 #### [textlint-rule-write-good](https://github.com/nodaguti/textlint-rule-write-good "nodaguti/textlint-rule-write-good: textlint rule to check your English styles with write-good")
 
@@ -107,12 +107,12 @@ It is a example of [Advanced: Paragraph rule](https://github.com/textlint/textli
 
 ### For Japanese
 
-#### [textlint-rule-max-ten](https://github.com/azu/textlint-rule-max-ten)
+#### [textlint-rule-max-ten](https://github.com/textlint-ja/textlint-rule-max-ten)
 
 Specify the maximum `、`(ten) can be used in a sentence.
 (一文に利用できる`、`の数をチェックするルール)
 
-#### [textlint-rule-max-kanji-continuous-len](https://github.com/azu/textlint-rule-max-kanji-continuous-len "textlint-rule-max-kanji-continuous-len")
+#### [textlint-rule-max-kanji-continuous-len](https://github.com/textlint-ja/textlint-rule-max-kanji-continuous-len "textlint-rule-max-kanji-continuous-len")
 
 漢字が連続できる最大文字数を制限するルール
 
@@ -124,16 +124,16 @@ JavaScript関連の用語を辞書を元にチェックする日本語向けの�
 
 [inao/WEB+DB PRESS用語統一ルール](https://gist.github.com/inao/f55e8232e150aee918b9 "inao/WEB+DB PRESS用語統一ルール")を元に表記揺れをチェックするルール。
 
-#### [textlint-rule-no-mix-dearu-desumasu](https://github.com/azu/textlint-rule-no-mix-dearu-desumasu)
+#### [textlint-rule-no-mix-dearu-desumasu](https://github.com/textlint-ja/textlint-rule-no-mix-dearu-desumasu)
 
 JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
 (「ですます」調と「である」調の混在をチェックするルール) 
 
-#### [textlint-rule-no-doubled-joshi](https://github.com/azu/textlint-rule-no-doubled-joshi "textlint-rule-no-doubled-joshi")
+#### [textlint-rule-no-doubled-joshi](https://github.com/textlint-ja/textlint-rule-no-doubled-joshi "textlint-rule-no-doubled-joshi")
 
 文中に同じ助詞が複数出てくるのをチェックするtextlintルール
 
-#### [textlint-rule-no-double-negative-ja](https://github.com/azu/textlint-rule-no-double-negative-ja "textlint-rule-no-double-negative-ja")
+#### [textlint-rule-no-double-negative-ja](https://github.com/textlint-ja/textlint-rule-no-double-negative-ja "textlint-rule-no-double-negative-ja")
 
 二重否定をチェックするルール
 
@@ -165,7 +165,7 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 
 セクションの**最初**のセンテンスの文字数をチェックするルール
 
-#### [textlint-rule-no-dropping-the-ra](https://github.com/azu/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
+#### [textlint-rule-no-dropping-the-ra](https://github.com/textlint-ja/textlint-rule-no-dropping-the-ra "azu/textlint-rule-no-dropping-the-ra")
 
 ら抜き言葉か使われてないかをチェックするルール
 
@@ -245,7 +245,7 @@ Welcome to write!
 - 感嘆符後のスペースの有無
 - 疑問符後のスペースの有無
 
-#### [textlint-rule-preset-japanese](https://github.com/azu/textlint-rule-preset-japanese "textlint-rule-preset-japanese")
+#### [textlint-rule-preset-japanese](https://github.com/textlint-ja/textlint-rule-preset-japanese "textlint-rule-preset-japanese")
 
 入門向け日本語のプリセット
 
@@ -336,14 +336,14 @@ create section from document node.
 
 Provides StructuredSource and functionality for converting range and loc vice versa.
 
-#### [Unist node utilties](https://github.com/wooorm/unist#unist-node-utilties "Unist node utilties")
+#### [Unist node utilties](https://github.com/syntax-tree/unist "Unist node utilties")
 
-[Unist](https://github.com/wooorm/unist#unist-node-utilties "Unist") is Universal Syntax Tree.
+[Unist](https://github.com/syntax-tree/unist "Unist") is Universal Syntax Tree.
 [TxtAST interface](https://github.com/textlint/textlint/blob/master/docs/txtnode.md "TxtAST interface") of textlint have a minimum of compatibility for unist.
 
 Maybe, Unist node utilties can used in textlint's rule.
 
-#### [unist-util-map](https://github.com/azu/unist-util-map "unist-util-map")
+#### [unist-util-map](https://github.com/syntax-tree/unist-util-map "unist-util-map")
 
 >  Create a new Unist tree with all nodes that mapped by the provided function. 
 
