@@ -157,6 +157,10 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 
 よくある日本語の誤用をチェックするルール
 
+### [textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet](https://github.com/textlint-ja/textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet")
+
+全角と半角アルファベットを混在をチェックするtextlintルール 
+
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
 センテンスの文字数をチェックするルール
