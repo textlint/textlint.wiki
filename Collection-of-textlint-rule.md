@@ -69,6 +69,10 @@ Check empty section.
 
 textlint rule that found mismatch between date and weekday.
 
+#### ✔[textlint-rule-terminology](https://github.com/sapegin/textlint-rule-terminology)
+
+Check and fix correct terms spelling
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
