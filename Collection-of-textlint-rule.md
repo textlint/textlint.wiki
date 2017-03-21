@@ -340,6 +340,14 @@ split {japanese, english} text into sentences.
 
 create section from document node.
 
+#### [check-ends-with-period](https://github.com/azu/check-ends-with-period "check-ends-with-period")
+
+Check the text is ends with period mark.
+
+Related rules
+
+- [textlint-rule-ja-no-mixed-period](https://github.com/textlint-ja/textlint-rule-ja-no-mixed-period/ "textlint-rule-ja-no-mixed-period")
+
 #### [Constellation/structured-source](https://github.com/Constellation/structured-source "Constellation/structured-source")
 
 Provides StructuredSource and functionality for converting range and loc vice versa.
