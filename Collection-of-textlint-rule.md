@@ -73,6 +73,10 @@ textlint rule that found mismatch between date and weekday.
 
 Check and fix correct terms spelling
 
+#### ✔[textlint-rule-period-in-list-item](https://github.com/azu/textlint-rule-period-in-list-item "textlint-rule-period-in-list-item")
+
+Check with or without period in list item. 
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
@@ -188,6 +192,8 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 #### [textlint-rule-ja-no-mixed-period](https://github.com/textlint-ja/textlint-rule-ja-no-mixed-period "textlint-rule-ja-no-mixed-period")
 
 文末の句点記号(。)の統一 と 抜けをチェックするtextlintルールです。
+
+- 関連: [textlint-rule-period-in-list-item](https://github.com/azu/textlint-rule-period-in-list-item "textlint-rule-period-in-list-item")
 
 #### [textlint-rule-ja-yahoo-kousei](https://www.npmjs.com/package/textlint-rule-ja-yahoo-kousei "textlint-rule-ja-yahoo-kousei")
 
