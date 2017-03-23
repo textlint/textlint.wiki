@@ -1,0 +1,1 @@
+- Search npm:[keywords:textlintrule](https://npms.io/search?q=keywords%3Atextlintrule "keywords:textlintrule")
