@@ -1,2 +1,2 @@
-- [Official site](http://textlint.github.io/)
+- [Official site](https://textlint.github.io/)
 - [Documents](https://github.com/textlint/textlint/blob/master/docs/README.md "textlint/README.md at master · textlint/textlint")
