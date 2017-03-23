@@ -77,6 +77,16 @@ Check and fix correct terms spelling
 
 Check with or without period in list item. 
 
+#### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
+> Disallow to use NFD well-known as UTF8-MAC
+
+UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
+
+### ✔[ltextlint-rule-no-surrogate-pair](https://github.com/lostandfound/textlint-rule-no-surrogate-pair)
+
+Detects surrogate pairs in sentences.
+
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
@@ -149,10 +159,6 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 半角カタカナの使用を禁止するルール
 
-#### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
-
-UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
-
 #### [textlint-rule-ja-no-weak-phrase](https://github.com/textlint-ja/textlint-rule-ja-no-weak-phrase "textlint-rule-ja-no-weak-phrase")
 
 "〜かもしれない" のような弱い表現の利用を禁止するルール
@@ -214,6 +220,30 @@ Yahooの校正APIを叩くtextlintのルール
 - ページの始まりの見出しは#(h1)から始まる。
 - ページの始まり以外の見出しで#(h1)が使われていない。(##, ###,...を利用する。)
 - 見出しの深さ(h1, h2, h3など)は必ず１つずつ増加する。(h1, h3のように急に深くならない)
+
+### ✔[ltextlint-rule-hyogai-onkun](https://github.com/lostandfound/textlint-rule-hyogai-onkun)
+>  Check Hyogai Onkun(Kanji reading that has not been approved by Japanese government).
+
+表外音訓を検出します
+
+### ✔[ltextlint-rule-ja-hiragana-keishikimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-keishikimeishi)
+>  Check easy-to-read Keishikimeishi(pronouns) written in Hiragana than Kanji.
+
+漢字よりもひらがなで表記したほうが読みやすい形式名詞を指摘します
+### ✔[ltextlint-rule-ja-hiragana-daimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-daimeishi)
+>  Check easy-to-read Daimeishi(pronouns) written in Hiragana than Kanji.
+
+漢字よりもひらがなで表記したほうが読みやすい代名詞・形式名詞を指摘します
+
+### ✔[ltextlint-rule-ja-hiragana-fukushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-fukushi)
+>  Check easy-to-read Fukushi(adverbs) written in Hiragana than Kanji.
+
+漢字よりもひらがなで表記したほうが読みやすい副詞を指摘します
+
+### ✔[ltextlint-rule-ja-hiragana-hojodoushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-hojodoushi)
+>  Check easy-to-read Hojodoushi(auxiliary verbs) written in Hiragana than Kanji.
+
+漢字よりもひらがなで表記したほうが読みやすい補助動詞を指摘します
 
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
