@@ -245,6 +245,10 @@ Yahooの校正APIを叩くtextlintのルール
 
 漢字よりもひらがなで表記したほうが読みやすい補助動詞を指摘します
 
+#### [textlint-rule-ja-unnatural-alphabet](https://github.com/textlint-ja/textlint-rule-ja-unnatural-alphabet "textlint-rule-ja-unnatural-alphabet")
+
+IMEの入力ミスによるtypoなど不自然なアルファベットを指摘します。
+
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
 日本の小説における一般的な作法に従うための textlint ルールです。以下のような作法をサポートしています。
