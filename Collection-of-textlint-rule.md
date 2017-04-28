@@ -249,6 +249,10 @@ Yahooの校正APIを叩くtextlintのルール
 
 IMEの入力ミスによるtypoなど不自然なアルファベットを指摘します。
 
+#### [@textlint-ja/textlint-rule-no-insert-dropping-sa](https://github.com/textlint-ja/textlint-rule-no-insert-dropping-sa "@textlint-ja/textlint-rule-no-insert-dropping-sa")
+
+サ抜き、サ入れ表現の誤用を指摘します。
+
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
 日本の小説における一般的な作法に従うための textlint ルールです。以下のような作法をサポートしています。
