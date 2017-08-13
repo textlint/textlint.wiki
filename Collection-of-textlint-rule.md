@@ -92,6 +92,10 @@ Detects surrogate pairs in sentences.
 
 Check use of unexpanded acronym.
 
+#### ✔[textlint-rule-abbr-within-parentheses](https://github.com/azu/textlint-rule-abbr-within-parentheses "textlint-rule-abbr-within-parentheses")
+
+Check if write abbreviations within parentheses.
+
 #### [textlint-rule-rousseau](https://github.com/azu/textlint-rule-rousseau "azu/textlint-rule-rousseau: textlint rule check english sentence using rousseau")
 
 Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
