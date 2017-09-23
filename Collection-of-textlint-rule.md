@@ -86,6 +86,10 @@ UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点�
 
 Detects surrogate pairs in sentences.
 
+#### [textlint-rule-languagetool](https://github.com/UFOMelkor/textlint-rule-languagetool "textlint-rule-languagetool")
+
+Languagetool support for textlint 
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
