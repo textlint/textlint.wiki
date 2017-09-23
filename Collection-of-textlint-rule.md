@@ -174,7 +174,7 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 よくある日本語の誤用をチェックするルール
 
-### [textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet](https://github.com/textlint-ja/textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet")
+#### [textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet](https://github.com/textlint-ja/textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet")
 
 全角と半角アルファベットを混在をチェックするtextlintルール 
 
