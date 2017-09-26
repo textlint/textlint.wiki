@@ -82,7 +82,7 @@ Check with or without period in list item.
 
 UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
 
-#### ✔[ltextlint-rule-no-surrogate-pair](https://github.com/lostandfound/textlint-rule-no-surrogate-pair)
+#### ✔[textlint-rule-no-surrogate-pair](https://github.com/lostandfound/textlint-rule-no-surrogate-pair)
 
 Detects surrogate pairs in sentences.
 
@@ -228,27 +228,27 @@ Yahooの校正APIを叩くtextlintのルール
 - ページの始まり以外の見出しで#(h1)が使われていない。(##, ###,...を利用する。)
 - 見出しの深さ(h1, h2, h3など)は必ず１つずつ増加する。(h1, h3のように急に深くならない)
 
-#### ✔[ltextlint-rule-hyogai-onkun](https://github.com/lostandfound/textlint-rule-hyogai-onkun)
+#### ✔[textlint-rule-hyogai-onkun](https://github.com/lostandfound/textlint-rule-hyogai-onkun)
 >  Check Hyogai Onkun(Kanji reading that has not been approved by Japanese government).
 
 表外音訓を検出します
 
-### ✔[ltextlint-rule-ja-hiragana-keishikimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-keishikimeishi)
+### ✔[textlint-rule-ja-hiragana-keishikimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-keishikimeishi)
 >  Check easy-to-read Keishikimeishi(pronouns) written in Hiragana than Kanji.
 
 漢字よりもひらがなで表記したほうが読みやすい形式名詞を指摘します
 
-#### ✔[ltextlint-rule-ja-hiragana-daimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-daimeishi)
+#### ✔[textlint-rule-ja-hiragana-daimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-daimeishi)
 >  Check easy-to-read Daimeishi(pronouns) written in Hiragana than Kanji.
 
 漢字よりもひらがなで表記したほうが読みやすい代名詞・形式名詞を指摘します
 
-#### ✔[ltextlint-rule-ja-hiragana-fukushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-fukushi)
+#### ✔[textlint-rule-ja-hiragana-fukushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-fukushi)
 >  Check easy-to-read Fukushi(adverbs) written in Hiragana than Kanji.
 
 漢字よりもひらがなで表記したほうが読みやすい副詞を指摘します
 
-#### ✔[ltextlint-rule-ja-hiragana-hojodoushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-hojodoushi)
+#### ✔[textlint-rule-ja-hiragana-hojodoushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-hojodoushi)
 >  Check easy-to-read Hojodoushi(auxiliary verbs) written in Hiragana than Kanji.
 
 漢字よりもひらがなで表記したほうが読みやすい補助動詞を指摘します
