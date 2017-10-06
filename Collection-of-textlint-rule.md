@@ -415,6 +415,10 @@ Maybe, Unist node utilties can used in textlint's rule.
 
 >  Create a new Unist tree with all nodes that mapped by the provided function. 
 
+#### [compromise](https://github.com/nlp-compromise/compromise "nlp-compromise/compromise: natural language processing, in javascript")
+
+> natural language processing, in javascript
+
 ### For Japanese
 
 #### [kuromoji.js](https://github.com/takuyaa/kuromoji.js "kuromoji.js")
