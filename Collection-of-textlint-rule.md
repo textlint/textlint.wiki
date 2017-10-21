@@ -130,6 +130,18 @@ Proofreading with [btford/write-good](https://github.com/btford/write-good "btfo
 
 It is a example of [Advanced: Paragraph rule](https://github.com/textlint/textlint/blob/master/docs/rule-advanced.md "Advanced: Paragraph rule") in textlint's documents.
 
+#### ✔[textlint-rule-apostrophe](https://github.com/sapegin/textlint-rule-apostrophe)
+
+Check and fix correct apostrophe usage (replace ' and ‘ with ’).
+
+#### ✔[textlint-rule-diacritics](https://github.com/sapegin/textlint-rule-diacritics)
+
+Check and fix the usage of diacritics (deja vu → déjà vu, doppelganger → doppelgänger).
+
+#### ✔[textlint-rule-stop-words](https://github.com/sapegin/textlint-rule-stop-words)
+
+Find filler words, buzzwords and clichés (like the month of, thick as a brick, utilize).
+
 ### For Japanese
 
 #### [textlint-rule-max-ten](https://github.com/textlint-ja/textlint-rule-max-ten)
