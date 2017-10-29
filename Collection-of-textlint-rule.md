@@ -142,6 +142,10 @@ Check and fix the usage of diacritics (deja vu → déjà vu, doppelganger → d
 
 Find filler words, buzzwords and clichés (like the month of, thick as a brick, utilize).
 
+#### ✔[textlint-rule-en-capitalization](https://github.com/textlint-rule/textlint-rule-en-capitalization)
+
+Check and fix capitalization.
+
 ### For Japanese
 
 #### [textlint-rule-max-ten](https://github.com/textlint-ja/textlint-rule-max-ten)
