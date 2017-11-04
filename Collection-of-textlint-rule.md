@@ -277,6 +277,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 サ抜き、サ入れ表現の誤用を指摘します。
 
+#### [textlint-rule-prefer-tari-tari](https://github.com/textlint-ja/textlint-rule-prefer-tari-tari "textlint-rule-prefer-tari-tari")
+
+>  例示・並列・対表現の「〜たり〜たりする」をチェックするtextlintルール 
+
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
 日本の小説における一般的な作法に従うための textlint ルールです。以下のような作法をサポートしています。
