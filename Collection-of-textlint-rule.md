@@ -82,6 +82,10 @@ Check with or without period in list item.
 
 UTF8-MAC 濁点として知られるPDFからコピペなどで起きる濁点を見つけて修正するルール
 
+#### ✔[@textlint-rule/textlint-rule-no-invalid-control-character](https://github.com/textlint-rule/textlint-rule-no-invalid-control-character "@textlint-rule/textlint-rule-no-invalid-control-character")
+
+Check invalid control character in the document.
+
 #### ✔[textlint-rule-no-surrogate-pair](https://github.com/lostandfound/textlint-rule-no-surrogate-pair)
 
 Detects surrogate pairs in sentences.
