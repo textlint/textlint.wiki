@@ -300,6 +300,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 - マイナス記号(−)は数字の前にしか許可しない
 - アラビア数字は最大桁数までしか許可しない
 
+#### [textlint-rule-a3rt-proofreading](https://github.com/sters/textlint-rule-a3rt-proofreading)
+
+[A3RT Proofreading API](https://a3rt.recruit-tech.co.jp/product/proofreadingAPI/) を実行した結果を指摘します。
+
 ## Preset List
 
 ### English
