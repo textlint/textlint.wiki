@@ -94,6 +94,12 @@ Detects surrogate pairs in sentences.
 
 Languagetool support for textlint 
 
+#### [@textlint-rule/textlint-rule-require-header-id](https://github.com/textlint-rule/textlint-rule-require-header-id "@textlint-rule/textlint-rule-require-header-id")
+
+Check `{#id}` for each headers.
+
+----
+
 ### For English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
