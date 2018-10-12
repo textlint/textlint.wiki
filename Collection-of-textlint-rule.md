@@ -98,6 +98,10 @@ Languagetool support for textlint
 
 Check `{#id}` for each headers.
 
+#### [@textlint-rule/textlint-rule-no-unmatched-pair](https://github.com/textlint-rule/textlint-rule-no-unmatched-pair)
+
+Check unmatched pairs like "（" and ")"
+
 ----
 
 ### For English
