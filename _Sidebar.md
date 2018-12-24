@@ -1,3 +1,3 @@
-- [Official site](https://textlint.github.io/)
+- [Website](https://textlint.github.io/)
 - [Documents](https://github.com/textlint/textlint/blob/master/docs/README.md "textlint/README.md at master · textlint/textlint")
 - npm:[textlintrule](https://npms.io/search?q=keywords%3Atextlintrule "keywords:textlintrule")
