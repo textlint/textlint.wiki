@@ -23,7 +23,7 @@ Check `- [ ]` TODO text.
 
 #### [textlint-rule-no-start-duplicated-conjunction](https://github.com/azu/textlint-rule-no-start-duplicated-conjunction "textlint-rule-no-start-duplicated-conjunction")
 
-This rule check no start with duplicated conjunction.
+This rule checks for sentences that start with a duplicated conjunction.
 
 #### ✔[textlint-rule-prh](https://github.com/azu/textlint-rule-prh "textlint-rule-prh")
 
@@ -31,19 +31,19 @@ This rule is for [vvakame/prh](https://github.com/prh/prh "vvakame/prh") check t
 
 #### [textlint-rule-max-number-of-lines](https://github.com/azu/textlint-rule-max-number-of-lines "azu/textlint-rule-max-number-of-lines")
 
-This rule check number of lines > `max`.
+This rule checks for number of lines > `max`.
 
 #### [textlint-rule-max-comma](https://github.com/azu/textlint-rule-max-comma "textlint-rule-max-comma")
 
-Limit maximum comma(,) count of sentence.
+Limit maximum comma(,) count in a sentence.
 
 #### [textlint-rule-no-exclamation-question-mark](https://github.com/azu/textlint-rule-no-exclamation-question-mark "textlint-rule-no-exclamation-question-mark")
 
-Disallow exclamation and question mark.
+Disallow exclamation and question marks.
 
 #### [textlint-rule-ng-word](https://www.npmjs.com/package/textlint-rule-ng-word "textlint-rule-ng-word")
 
-Check NG words. Set Ng words to options.
+Check NG words. Set NG words to options.
 
 #### [textlint-rule-sjsj](https://github.com/azu/textlint-rule-sjsj "azu/textlint-rule-sjsj")
 
@@ -63,15 +63,15 @@ Report error by node's type for debugging.
 
 #### [textlint-rule-no-empty-section](https://github.com/azu/textlint-rule-no-empty-section "textlint-rule-no-empty-section")
 
-Check empty section.
+Check for empty sections.
 
 #### ✔[textlint-rule-date-weekday-mismatch](https://github.com/azu/textlint-rule-date-weekday-mismatch "textlint-rule-date-weekday-mismatch")
 
-textlint rule that found mismatch between date and weekday.
+textlint rule to find mismatches between date and weekday.
 
 #### ✔[textlint-rule-terminology](https://github.com/sapegin/textlint-rule-terminology)
 
-Check and fix correct terms spelling
+Check and fix correct terms spelling.
 
 #### ✔[textlint-rule-period-in-list-item](https://github.com/azu/textlint-rule-period-in-list-item "textlint-rule-period-in-list-item")
 
@@ -100,7 +100,7 @@ Check `{#id}` for each headers.
 
 #### [@textlint-rule/textlint-rule-no-unmatched-pair](https://github.com/textlint-rule/textlint-rule-no-unmatched-pair)
 
-Check unmatched pairs like "（" and ")"
+Check unmatched pairs like "（" and ")".
 
 ----
 
@@ -112,11 +112,11 @@ Check use of unexpanded acronym.
 
 #### ✔[textlint-rule-abbr-within-parentheses](https://github.com/azu/textlint-rule-abbr-within-parentheses "textlint-rule-abbr-within-parentheses")
 
-Check if write abbreviations within parentheses.
+Check if abbreviations are written within parentheses.
 
 #### [textlint-rule-rousseau](https://github.com/azu/textlint-rule-rousseau "azu/textlint-rule-rousseau: textlint rule check english sentence using rousseau")
 
-Check english sentence using [rousseau](https://github.com/GitbookIO/rousseau).
+Check English sentence using [rousseau](https://github.com/GitbookIO/rousseau).
 
 #### [textlint-rule-alex](https://github.com/azu/textlint-rule-alex "azu/textlint-rule-alex: textlint rule for alex")
 
@@ -140,9 +140,9 @@ Proofreading with [btford/write-good](https://github.com/btford/write-good "btfo
 
 #### [textlint-rule-en-max-word-count](https://github.com/azu/textlint-rule-en-max-word-count "textlint-rule-en-max-word-count")
 
-> textlint rule that specify the maximum word count of a sentence.
+> textlint rule to specify the maximum word count of a sentence.
 
-It is a example of [Advanced: Paragraph rule](https://github.com/textlint/textlint/blob/master/docs/rule-advanced.md "Advanced: Paragraph rule") in textlint's documents.
+It is an example of [Advanced: Paragraph rule](https://github.com/textlint/textlint/blob/master/docs/rule-advanced.md "Advanced: Paragraph rule") in textlint's documents.
 
 #### ✔[textlint-rule-apostrophe](https://github.com/sapegin/textlint-rule-apostrophe)
 
