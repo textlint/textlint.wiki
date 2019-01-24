@@ -1,4 +1,4 @@
-# A Collection of textlint rules
+# Collection of textlint rules
 
 ## How to add rule?
 
