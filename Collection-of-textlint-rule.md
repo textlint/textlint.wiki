@@ -1,4 +1,4 @@
-# Collection of textlint rules
+<!-- Please do not change page title. It will change the url -->
 
 ## How to add rule?
 
