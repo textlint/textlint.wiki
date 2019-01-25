@@ -1,4 +1,4 @@
-<!-- Please do not change page title. It will change the url -->
+<!-- Please do not edit page title. It will change the url and break inbound link -->
 
 A collection of textlint rules, plugins, libraries.
 
