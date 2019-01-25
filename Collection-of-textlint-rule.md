@@ -1,5 +1,7 @@
 <!-- Please do not change page title. It will change the url -->
 
+A collection of textlint rules, plugins, libraries.
+
 ## How to add rule?
 
 You can fill the format and Edit this page!
@@ -7,15 +9,32 @@ You can fill the format and Edit this page!
 ```
 #### [<rule-name>](<URL>)
 
-Description
-
+Short description.
 ```
 
 Note: ✔ is fixable mark. Some rules are fixable using the `--fix` command line flag.
 
+## Contents
+
+- [Rule List](#rule-list)
+    - [Global](#rules-global)
+    - [English](#rules-english)
+    - [Japanese](#rules-japanese)
+- [Rule Preset List](#rule-preset-list)
+    - [English](#rule-presets-english)
+    - [Japanese](#rule-presets-japanese)
+- [Filter Rule List](#filter-rule-list)
+- [Plugin List](#plugin-list)
+- [Rule Libraries](#rule-libraries)
+    - [Enviroments](#rule-libraries-enviroments)
+    - [Global](#rule-libraries-global)
+    - [Japanese](#rule-libraries-japanese)
+
 ## Rule List
 
-### For global
+A list of textlint rules.
+
+### Rules: Global
 
 #### [textlint-rule-no-todo](https://github.com/azu/textlint-rule-no-todo)
 
@@ -104,7 +123,7 @@ Check unmatched pairs like "（" and ")".
 
 ----
 
-### For English
+### Rules: English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
 
@@ -160,7 +179,9 @@ Find filler words, buzzwords and clichés (like the month of, thick as a brick, 
 
 Check and fix capitalization.
 
-### For Japanese
+----
+
+### Rules: Japanese
 
 #### [textlint-rule-max-ten](https://github.com/textlint-ja/textlint-rule-max-ten)
 
@@ -314,13 +335,15 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 [A3RT Proofreading API](https://a3rt.recruit-tech.co.jp/product/proofreadingAPI/) を実行した結果を指摘します。
 
-## Preset List
+----
 
-### English
+## Rule Preset List
 
-Welcome to write!
+### Rule Presets: English
 
-### Japanese
+- [ ] Welcome to Pull Request
+
+### Rule Presets: Japanese
 
 #### ✔[textlint-rule-preset-ja-technical-writing](https://github.com/textlint-ja/textlint-rule-preset-ja-technical-writing "textlint-rule-preset-ja-technical-writing")
 
@@ -349,7 +372,9 @@ Welcome to write!
 
 - [ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch](http://efcl.info/2015/12/30/textlint-preset/ "ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch")
 
-## Filter rule
+----
+
+## Filter Rule List
 
 ### [textlint-filter-rule-whitelist](https://github.com/textlint/textlint-filter-rule-whitelist "textlint-filter-rule-whitelist")
 
@@ -372,7 +397,7 @@ Disables all rules between comments
 
 Filter error by node type.
 
-## Processor Plugin List
+## Plugin List
 
 ### [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
 
@@ -394,11 +419,11 @@ Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http
 
 Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
 
-## Rule Helper
+## Rule Libraries
 
-Help to create rule.
+A helper library for creating rule.
 
-### Enviroments
+### Rule Libraries: Enviroments
 
 #### [textlint/create-textlint-rule](https://github.com/textlint/create-textlint-rule)
 
@@ -411,7 +436,7 @@ It is similar with [create-react-app](https://github.com/facebookincubator/creat
 textlint npm-run-scripts CLI help to create textlint rule.
 It contains build and test scripts.
 
-### Global
+### Rule Libraries: Global
 
 #### [textlint-rule-helper](https://github.com/textlint/textlint-rule-helper "textlint-rule-helper")
 
@@ -457,7 +482,7 @@ Maybe, Unist node utilties can used in textlint's rule.
 
 > natural language processing, in javascript
 
-### For Japanese
+### Rule Libraries: Japanese
 
 #### [kuromoji.js](https://github.com/takuyaa/kuromoji.js "kuromoji.js")
 
