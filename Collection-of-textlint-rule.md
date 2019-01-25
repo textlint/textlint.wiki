@@ -464,7 +464,7 @@ Asciidoctor support for textlint using asciidoctor.js.
 
 ## Rule Libraries
 
-A helper library for creating rule.
+A list of helper library for creating rule.
 
 ### Rule Libraries: Enviroments
 
