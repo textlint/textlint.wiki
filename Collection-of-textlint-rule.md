@@ -123,6 +123,10 @@ Check unmatched pairs like "（" and ")".
 
 ----
 
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
 ### Rules: English
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
@@ -180,6 +184,11 @@ Find filler words, buzzwords and clichés (like the month of, thick as a brick, 
 Check and fix capitalization.
 
 ----
+
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
 
 ### Rules: Japanese
 
@@ -337,11 +346,21 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 ----
 
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
 ## Rule Preset List
 
 ### Rule Presets: English
 
 - [ ] Welcome to Pull Request
+
+----
+
+<sub>[⇧ back to top](#contents)</sub>
+
+---
 
 ### Rule Presets: Japanese
 
@@ -374,6 +393,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 ----
 
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
 ## Filter Rule List
 
 ### [textlint-filter-rule-whitelist](https://github.com/textlint/textlint-filter-rule-whitelist "textlint-filter-rule-whitelist")
@@ -397,6 +420,12 @@ Disables all rules between comments
 
 Filter error by node type.
 
+----
+
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
 ## Plugin List
 
 ### [textlint-plugin-html](https://github.com/textlint/textlint-plugin-html "textlint-plugin-html")
@@ -418,6 +447,12 @@ Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http
 ### [textlint-plugin-satsuki](https://github.com/7pairs/textlint-plugin-satsuki "textlint-plugin-satsuki")
 
 Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
+
+----
+
+<sub>[⇧ back to top](#contents)</sub>
+
+---
 
 ## Rule Libraries
 
