@@ -293,7 +293,7 @@ Yahooの校正APIを叩くtextlintのルール
 
 表外音訓を検出します
 
-### ✔[textlint-rule-ja-hiragana-keishikimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-keishikimeishi)
+#### ✔[textlint-rule-ja-hiragana-keishikimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-keishikimeishi)
 >  Check easy-to-read Keishikimeishi(pronouns) written in Hiragana than Kanji.
 
 漢字よりもひらがなで表記したほうが読みやすい形式名詞を指摘します
