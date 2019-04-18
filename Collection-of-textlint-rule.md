@@ -133,7 +133,7 @@ Check unmatched pairs like "（" and ")".
 
 Check use of unexpanded acronym.
 
-#### [textlint-rule-spelling](https://github.com/ta2gch/textlint-rule-spelling "textlint-rule-spelling")
+#### ✔[textlint-rule-spelling](https://github.com/ta2gch/textlint-rule-spelling "textlint-rule-spelling")
 
 Check spellings with much more language dictionaries.
 
