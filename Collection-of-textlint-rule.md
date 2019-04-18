@@ -133,6 +133,10 @@ Check unmatched pairs like "（" and ")".
 
 Check use of unexpanded acronym.
 
+#### [textlint-rule-spelling](https://github.com/ta2gch/textlint-rule-spelling "textlint-rule-spelling")
+
+Check spellings with much more language dictionaries.
+
 #### ✔[textlint-rule-abbr-within-parentheses](https://github.com/azu/textlint-rule-abbr-within-parentheses "textlint-rule-abbr-within-parentheses")
 
 Check if abbreviations are written within parentheses.
