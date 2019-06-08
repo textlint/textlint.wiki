@@ -121,6 +121,10 @@ Check `{#id}` for each headers.
 
 Check unmatched pairs like "（" and ")".
 
+#### ✔[textlint-rule-footnote-order](https://github.com/textlint-rule/textlint-rule-footnote-order)
+
+Sort footnote identifier([^1]) order in Markdown.
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
