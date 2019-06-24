@@ -125,6 +125,11 @@ Check unmatched pairs like "（" and ")".
 
 Sort footnote identifier([^1]) order in Markdown.
 
+#### [textlint-rule-max-doc-width](https://github.com/0Delta/textlint-rule-max-doc-width)
+
+Check long line. Prevent writing on the desk.
+長過ぎる行をチェックするルール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
