@@ -7,7 +7,7 @@ A collection of textlint rules, plugins, and libraries.
 You can fill the format and Edit this page!
 
 ```
-#### [<rule-name>](<URL>)
+#### [<rule-package-name>](<URL>)
 
 Short description.
 ```
