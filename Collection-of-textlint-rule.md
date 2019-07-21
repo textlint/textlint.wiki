@@ -301,10 +301,6 @@ Yahooの校正APIを叩くtextlintのルール
 - ページの始まり以外の見出しで#(h1)が使われていない。(##, ###,...を利用する。)
 - 見出しの深さ(h1, h2, h3など)は必ず１つずつ増加する。(h1, h3のように急に深くならない)
 
-#### ✔[textlint-rule-hyogai-onkun](https://github.com/lostandfound/textlint-rule-hyogai-onkun)
->  Check Hyogai Onkun(Kanji reading that has not been approved by Japanese government).
-
-表外音訓を検出します
 
 #### ✔[textlint-rule-ja-hiragana-keishikimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-keishikimeishi)
 >  Check easy-to-read Keishikimeishi(pronouns) written in Hiragana than Kanji.
