@@ -307,11 +307,6 @@ Yahooの校正APIを叩くtextlintのルール
 
 漢字よりもひらがなで表記したほうが読みやすい形式名詞を指摘します
 
-#### ✔[textlint-rule-ja-hiragana-daimeishi](https://github.com/lostandfound/textlint-rule-ja-hiragana-daimeishi)
->  Check easy-to-read Daimeishi(pronouns) written in Hiragana than Kanji.
-
-漢字よりもひらがなで表記したほうが読みやすい代名詞・形式名詞を指摘します
-
 #### ✔[textlint-rule-ja-hiragana-fukushi](https://github.com/lostandfound/textlint-rule-ja-hiragana-fukushi)
 >  Check easy-to-read Fukushi(adverbs) written in Hiragana than Kanji.
 
