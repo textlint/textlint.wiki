@@ -327,7 +327,11 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 #### [textlint-rule-prefer-tari-tari](https://github.com/textlint-ja/textlint-rule-prefer-tari-tari "textlint-rule-prefer-tari-tari")
 
->  例示・並列・対表現の「〜たり〜たりする」をチェックするtextlintルール 
+例示・並列・対表現の「〜たり〜たりする」をチェックするtextlintルール 
+
+#### [@textlint-ja/textlint-rule-no-synonyms](https://github.com/textlint-ja/textlint-rule-no-synonyms)
+
+`リポジトリ`と`レポジトリ`といった同義語を表記ゆれをチェックするtextlintルール 
 
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
