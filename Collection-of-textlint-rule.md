@@ -352,6 +352,11 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 [A3RT Proofreading API](https://a3rt.recruit-tech.co.jp/product/proofreadingAPI/) を実行した結果を指摘します。
 
+#### [textlint-rule-use-si-units](https://github.com/kn1cht/textlint-rule-use-si-units)
+
+- 国際単位系（SI）の単位以外の使用を禁止します。
+- JTF日本語標準スタイルガイドにも単位についての規定がありますが、[textlint-rule-preset-jtf-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)では「不可」となっていて実装がなかったため作成しました。
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
@@ -398,6 +403,11 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 入門向け日本語のプリセット
 
 - [ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch](http://efcl.info/2015/12/30/textlint-preset/ "ルールプリセットを使ってお手軽にtextlint入門 | Web Scratch")
+
+#### [textlint-rule-preset-ja-engineering-paper](https://github.com/kn1cht/textlint-rule-preset-ja-engineering-paper)
+
+- 日本語の工学系論文のためのプリセット
+- 句読点など、通常の日本語執筆ルールとは異なる慣習もありますので、他のルールとの競合にご注意ください
 
 ----
 
