@@ -357,6 +357,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 - 国際単位系（SI）の単位以外の使用を禁止します。
 - JTF日本語標準スタイルガイドにも単位についての規定がありますが、[textlint-rule-preset-jtf-style](https://github.com/textlint-ja/textlint-rule-preset-JTF-style)では「不可」となっていて実装がなかったため作成しました。
 
+#### [textlint-rule-joyo-kanji](https://github.com/kongou-ae/textlint-rule-joyo-kanji)
+
+常用漢字を使っているかチェックするtextlintルール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
