@@ -389,7 +389,7 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 [JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）")に従ったルールでチェックできるプリセット。
 
-#### ✔[textlint-rule-spacing](https://github.com/textlint-ja/textlint-rule-spacing "textlint-rule-spacing")
+#### ✔[textlint-rule-preset-ja-spacing](https://github.com/textlint-ja/textlint-rule-preset-ja-spacing)
 
 半角/全角スペースについてのルールプリセット。
 次のようなルールがまとめられたもので、それぞれのルールを個別にインストールすることもできます。
