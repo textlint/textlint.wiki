@@ -20,6 +20,7 @@ Note: ✔ is fixable mark. Some rules are fixable using the `--fix` command line
     - [Global](#rules-global)
     - [English](#rules-english)
     - [Japanese](#rules-japanese)
+    - [Chinese](#rules-japanese)
 - [Rule Preset List](#rule-preset-list)
     - [English](#rule-presets-english)
     - [Japanese](#rule-presets-japanese)
@@ -360,6 +361,18 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 #### [textlint-rule-joyo-kanji](https://github.com/kongou-ae/textlint-rule-joyo-kanji)
 
 常用漢字を使っているかチェックするtextlintルール
+
+----
+
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
+### Rules: Chinese
+
+#### [textlint-rule-zh-half-and-full-width-bracket](textlint-rule-zh-half-and-full-width-bracket)
+
+检测是否使用了指定的全角或半角括号。可配置三种规则：一律使用全角、一律使用半角、括号内全是中文时全角否则半角。
 
 ----
 
