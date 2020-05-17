@@ -370,7 +370,7 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 ### Rules: Chinese
 
-#### ✔[textlint-rule-zh-half-and-full-width-bracket](textlint-rule-zh-half-and-full-width-bracket)
+#### ✔[textlint-rule-zh-half-and-full-width-bracket](https://github.com/ylc395/textlint-rule-zh-half-and-full-width-bracket)
 
 检测是否使用了指定的全角或半角括号。可配置三种规则：一律使用全角、一律使用半角、括号内全是中文时全角否则半角。
 
