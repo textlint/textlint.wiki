@@ -362,6 +362,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 常用漢字を使っているかチェックするtextlintルール
 
+#### [textlint-rule-no-hoso-kinshi-yogo](https://github.com/blue-hood/textlint-rule-no-hoso-kinshi-yogo)
+
+放送禁止用語をチェックするtextlintルール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
