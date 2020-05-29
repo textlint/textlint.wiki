@@ -197,6 +197,10 @@ Find filler words, buzzwords and clichés (like the month of, thick as a brick, 
 
 Check and fix capitalization.
 
+#### ✔[textlint-rule-en-spell](https://github.com/blue-hood/textlint-rule-en-spell)
+
+A textlint rule to check English spelling. The dictionary is included. 
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
@@ -366,7 +370,7 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 文章の中でJIS X 0213:2004（JIS2004）範囲外の文字が使われていると検出します。検出された文字は一部の電子書籍のリーディングシステムで表示ができないため注意が必要です。
 
-#### [textlint-rule-no-hoso-kinshi-yogo](https://github.com/blue-hood/textlint-rule-no-hoso-kinshi-yogo)
+#### ✔[textlint-rule-no-hoso-kinshi-yogo](https://github.com/blue-hood/textlint-rule-no-hoso-kinshi-yogo)
 
 放送禁止用語をチェックするtextlintルール
 
