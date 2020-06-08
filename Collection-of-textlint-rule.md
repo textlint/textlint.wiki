@@ -95,7 +95,7 @@ Check and fix correct terms spelling.
 
 #### ✔[textlint-rule-period-in-list-item](https://github.com/azu/textlint-rule-period-in-list-item "textlint-rule-period-in-list-item")
 
-Check with or without period in list item. 
+Check with or without period in list item.
 
 #### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
 > Disallow to use NFD well-known as UTF8-MAC
@@ -112,7 +112,7 @@ Detects surrogate pairs in sentences.
 
 #### [textlint-rule-languagetool](https://github.com/UFOMelkor/textlint-rule-languagetool "textlint-rule-languagetool")
 
-Languagetool support for textlint 
+Languagetool support for textlint
 
 #### [@textlint-rule/textlint-rule-require-header-id](https://github.com/textlint-rule/textlint-rule-require-header-id "@textlint-rule/textlint-rule-require-header-id")
 
@@ -199,7 +199,7 @@ Check and fix capitalization.
 
 #### ✔[textlint-rule-en-spell](https://github.com/blue-hood/textlint-rule-en-spell)
 
-A textlint rule to check English spelling. The dictionary is included. 
+A textlint rule to check English spelling. The dictionary is included.
 
 ----
 
@@ -230,7 +230,7 @@ JavaScript関連の用語を辞書を元にチェックする日本語向けの�
 #### [textlint-rule-no-mix-dearu-desumasu](https://github.com/textlint-ja/textlint-rule-no-mix-dearu-desumasu)
 
 JapaneseStyle rule that reports errors if the input file contains both “dearu” and “desu-masu” style.
-(「ですます」調と「である」調の混在をチェックするルール) 
+(「ですます」調と「である」調の混在をチェックするルール)
 
 #### [textlint-rule-no-doubled-joshi](https://github.com/textlint-ja/textlint-rule-no-doubled-joshi "textlint-rule-no-doubled-joshi")
 
@@ -258,7 +258,7 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 #### [textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet](https://github.com/textlint-ja/textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet")
 
-全角と半角アルファベットを混在をチェックするtextlintルール 
+全角と半角アルファベットを混在をチェックするtextlintルール
 
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
@@ -332,11 +332,11 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 #### [textlint-rule-prefer-tari-tari](https://github.com/textlint-ja/textlint-rule-prefer-tari-tari "textlint-rule-prefer-tari-tari")
 
-例示・並列・対表現の「〜たり〜たりする」をチェックするtextlintルール 
+例示・並列・対表現の「〜たり〜たりする」をチェックするtextlintルール
 
 #### [@textlint-ja/textlint-rule-no-synonyms](https://github.com/textlint-ja/textlint-rule-no-synonyms)
 
-`リポジトリ`と`レポジトリ`といった同義語を表記ゆれをチェックするtextlintルール 
+`リポジトリ`と`レポジトリ`といった同義語を表記ゆれをチェックするtextlintルール
 
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
@@ -496,11 +496,11 @@ Add [Satsuki notation](http://adiary.org/v3man/Satsuki/) support
 Add LaTeX support
 
 ### [textlint-plugin-asciidoc-loose](https://github.com/azu/textlint-plugin-asciidoc-loose)
- 
+
 Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http://asciidoctor.org/ "Asciidoctor") **loose** support.
 
 ### [textlint-plugin-asciidoctor](https://github.com/seikichi/textlint-plugin-asciidoctor)
- 
+
 Asciidoctor support for textlint using asciidoctor.js.
 
 ----
@@ -566,7 +566,7 @@ Maybe, Unist node utilties can used in textlint's rule.
 
 #### [unist-util-map](https://github.com/syntax-tree/unist-util-map "unist-util-map")
 
->  Create a new Unist tree with all nodes that mapped by the provided function. 
+>  Create a new Unist tree with all nodes that mapped by the provided function.
 
 #### [compromise](https://github.com/nlp-compromise/compromise "nlp-compromise/compromise: natural language processing, in javascript")
 
