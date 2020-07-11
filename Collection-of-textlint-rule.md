@@ -503,6 +503,10 @@ Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http
 
 Asciidoctor support for textlint using asciidoctor.js.
 
+### [textlint-plugin-jsx](https://github.com/blue-hood/textlint-plugin-jsx)
+
+JSX and TSX support for textlint. 
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
