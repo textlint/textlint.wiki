@@ -446,9 +446,9 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 ## Filter Rule List
 
-### [textlint-filter-rule-whitelist](https://github.com/textlint/textlint-filter-rule-whitelist "textlint-filter-rule-whitelist")
+### [textlint-filter-rule-allowlist](https://github.com/textlint/textlint-filter-rule-allowlist)
 
-Filter any word by white list.
+filters any word by allowing lists.
 
 ### [textlint-filter-rule-comments](https://github.com/textlint/textlint-filter-rule-comments "textlint-filter-rule-comments")
 
