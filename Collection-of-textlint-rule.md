@@ -374,6 +374,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 放送禁止用語をチェックするtextlintルール
 
+#### [textlint-rule-ja-no-inappropriate-words](https://github.com/hata6502/textlint-rule-ja-no-inappropriate-words)
+
+不適切表現をチェックするtextlintルール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
