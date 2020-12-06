@@ -370,6 +370,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 常用漢字または人名用漢字であることをチェックするtextlintルール
 
+#### [textlint-rule-ja-kyoiku-kanji](https://github.com/hata6502/textlint-rule-ja-kyoiku-kanji)
+
+教育漢字であることをチェックするtextlintルール
+
 #### [textlint-rule-jis-charset](https://github.com/lostandfound/textlint-rule-jis-charset)
 
 文章の中でJIS X 0213:2004（JIS2004）範囲外の文字が使われていると検出します。検出された文字は一部の電子書籍のリーディングシステムで表示ができないため注意が必要です。
