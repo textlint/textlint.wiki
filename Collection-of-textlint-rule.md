@@ -479,6 +479,10 @@ Disables all rules between comments
 
 Filter error by node type.
 
+### [textlint-filter-rule-urls](https://github.com/hata6502/textlint-filter-rule-urls "textlint-filter-rule-urls")
+
+textlint filter rule that ignore reported errors at URLs.
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
