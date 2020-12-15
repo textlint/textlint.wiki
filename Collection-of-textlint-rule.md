@@ -483,6 +483,10 @@ Filter error by node type.
 
 textlint filter rule that ignore reported errors at URLs.
 
+### [textlint-filter-rule-ja-named-entities](https://github.com/hata6502/textlint-filter-rule-ja-named-entities "textlint-filter-rule-ja-named-entities")
+
+日本語の固有表現を取り除くtextlintフィルタールール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
