@@ -336,7 +336,11 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 #### [@textlint-ja/textlint-rule-no-synonyms](https://github.com/textlint-ja/textlint-rule-no-synonyms)
 
-`リポジトリ`と`レポジトリ`といった同義語を表記ゆれをチェックするtextlintルール
+`リポジトリ`と`レポジトリ`といった同義語の表記ゆれをチェックするtextlintルール
+
+#### [textlint-rule-ja-no-orthographic-variants](https://github.com/hata6502/textlint-rule-ja-no-orthographic-variants)
+
+表記ゆれをチェックするtextlintルール
 
 #### ✔[textlint-rule-general-novel-style-ja](https://github.com/io-monad/textlint-rule-general-novel-style-ja "textlint-rule-general-novel-style-ja")
 
@@ -385,10 +389,6 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 #### [textlint-rule-ja-no-inappropriate-words](https://github.com/hata6502/textlint-rule-ja-no-inappropriate-words)
 
 不適切表現をチェックするtextlintルール
-
-#### [textlint-rule-ja-no-orthographic-variants](https://github.com/hata6502/textlint-rule-ja-no-orthographic-variants)
-
-表記ゆれをチェックするtextlintルール
 
 ----
 
