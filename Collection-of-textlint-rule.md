@@ -388,7 +388,7 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 #### [textlint-rule-ja-no-orthographic-variants](https://github.com/hata6502/textlint-rule-ja-no-orthographic-variants)
 
-表記ゆれをチェックする textlint ルール
+表記ゆれをチェックするtextlintルール
 
 ----
 
