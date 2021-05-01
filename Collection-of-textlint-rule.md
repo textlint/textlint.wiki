@@ -131,6 +131,10 @@ Sort footnote identifier([^1]) order in Markdown.
 Check long line. Prevent writing on the desk.
 長過ぎる行をチェックするルール
 
+#### [textlint-rule-no-zero-width-spaces](https://github.com/hata6502/textlint-rule-no-zero-width-spaces)
+
+textlint rule that disallow zero width spaces.
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
