@@ -394,6 +394,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 不適切表現をチェックするtextlintルール
 
+#### [@textlint-ja/textlint-rule-no-filler](https://github.com/textlint-ja/textlint-rule-no-filler)
+
+「ええと」「あの」「まあ」などのフィラー（つなぎ表現）を禁止するtextlintルール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
