@@ -529,7 +529,7 @@ Add LaTeX support
 
 ### [textlint-plugin-asciidoc-loose](https://github.com/azu/textlint-plugin-asciidoc-loose)
 
-Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http://asciidoctor.org/ "Asciidoctor") **loose** support.
+<del>Add [AsciiDoc](http://www.methods.co.nz/asciidoc/ "AsciiDoc")/[Asciidoctor](http://asciidoctor.org/ "Asciidoctor") **loose** support.</del> Deprecated.
 
 ### [textlint-plugin-asciidoctor](https://github.com/seikichi/textlint-plugin-asciidoctor)
 
