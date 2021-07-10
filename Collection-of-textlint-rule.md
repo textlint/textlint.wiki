@@ -135,6 +135,10 @@ Check long line. Prevent writing on the desk.
 
 textlint rule that disallow zero width spaces.
 
+#### [textlint-rule-doubled-spaces](https://github.com/iwamatsu0430/textlint-rule-doubled-spaces)
+
+Check doubled spaces.
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
