@@ -141,10 +141,6 @@ Check doubled spaces.
 
 #### [@textlint-rule/textlint-rule-no-duplicate-abbr](https://github.com/textlint-rule/textlint-rule-no-duplicate-abbr)
 
-textlint rule that avoid adding duplicated suffix word for Acronyms and Abbreviations.
-
-#### [@textlint-rule/textlint-rule-no-duplicate-abbr](https://github.com/textlint-rule/textlint-rule-no-duplicate-abbr)
-
 Avoid adding duplicated suffix word for Acronyms and Abbreviations.
 
 
