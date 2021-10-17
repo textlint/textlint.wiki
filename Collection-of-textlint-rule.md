@@ -645,3 +645,7 @@ kuromojinのtoken同士を比較して、 形態素解析結果を元にしたto
 #### [sorted-joyo-kanji](https://www.npmjs.com/package/sorted-joyo-kanji "sorted-joyo-kanji")
 
 常用漢字一覧
+
+#### [sudachi-synonyms-dictionary](https://github.com/azu/sudachi-synonyms-dictionary)
+
+[Sudachi 同義語辞書](https://github.com/WorksApplications/SudachiDict/blob/develop/docs/synonyms.md)を扱うパッケージ。
