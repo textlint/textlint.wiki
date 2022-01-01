@@ -2,6 +2,10 @@
 
 A collection of textlint rules, plugins, and libraries.
 
+Feel free to fix the content or to add new rules.
+
+If you have a question, please create a [new discussion](https://github.com/textlint/textlint/discussions/new) with Q&A category.
+
 ## How to add rule?
 
 You can fill the format and Edit this page!
