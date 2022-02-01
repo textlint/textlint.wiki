@@ -227,7 +227,7 @@ A textlint rule to check English spelling. The dictionary is included.
 
 ### Rules: Japanese
 
-#### ✔[textlint-rule-ja-simple-user-dictionary](https://github.com/hata6502/textlint-rule-ja-simple-user-dictionary "textlint-rule-ja-simple-user-dictionary")
+#### [textlint-rule-ja-simple-user-dictionary](https://github.com/hata6502/textlint-rule-ja-simple-user-dictionary "textlint-rule-ja-simple-user-dictionary")
 
 シンプルなユーザー辞書をもとに校正するtextlintルール。
 
