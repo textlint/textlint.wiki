@@ -271,7 +271,7 @@ JapaneseStyle rule that reports errors if the input file contains both “dearu�
 
 #### [textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet](https://github.com/textlint-ja/textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet")
 
-全角と半角アルファベットを混在をチェックするtextlintルール
+全角と半角アルファベットの混在をチェックするtextlintルール
 
 #### [textlint-rule-sentence-length](https://github.com/azu/textlint-rule-sentence-length "azu/textlint-rule-sentence-length")
 
