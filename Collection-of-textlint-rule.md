@@ -89,6 +89,10 @@ Report error by node's type for debugging.
 
 Check for empty sections.
 
+#### [textlint-rule-no-empty-element](https://github.com/AhmedElwerdany/textlint-rule-no-empty-element "textlint-rule-no-empty-element")
+
+Check for empty elements.
+
 #### ✔[textlint-rule-date-weekday-mismatch](https://github.com/azu/textlint-rule-date-weekday-mismatch "textlint-rule-date-weekday-mismatch")
 
 textlint rule to find mismatches between date and weekday.
