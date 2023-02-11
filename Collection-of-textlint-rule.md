@@ -449,7 +449,7 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 #### ✔[textlint-rule-preset-jtf-style](https://github.com/azu/textlint-rule-preset-JTF-style)
 
-[JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/jp/style_guide/styleguide_top.html "JTF日本語標準スタイルガイド（翻訳用）")に従ったルールでチェックできるプリセット。
+[JTF日本語標準スタイルガイド（翻訳用）](https://www.jtf.jp/tips/styleguide "JTF日本語標準スタイルガイド（翻訳用）")に従ったルールでチェックできるプリセット。
 
 #### ✔[textlint-rule-preset-ja-spacing](https://github.com/textlint-ja/textlint-rule-preset-ja-spacing)
 
