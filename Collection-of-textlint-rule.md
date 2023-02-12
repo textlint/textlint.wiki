@@ -633,13 +633,14 @@ Provide a high level wrapper for [kuromoji.js](https://github.com/takuyaa/kuromo
 
 - Promise API
 - Cache System
+- Online Playground: <https://kuromojin.netlify.app/>
 
 #### [morpheme-match](https://github.com/azu/morpheme-match "morpheme-match")
 
 kuromojinのtoken同士を比較して、 形態素解析結果を元にしたtoken辞書による比較を行うライブラリです。
 Websiteで形態素解析結果をリアルタイムに見ることができます。
 
-- Website: [morpheme-match](https://azu.github.io/morpheme-match/ "morpheme-match")
+- Online Playground: <https://azu.github.io/morpheme-match/>
 
 #### [morpheme-match-all](https://github.com/azu/morpheme-match-all "azu/morpheme-match-all: A wrapper of morpheme-match API. Match all kuromoji&#39;s tokens.")
 
