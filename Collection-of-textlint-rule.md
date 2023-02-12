@@ -602,14 +602,14 @@ Related rules
 
 - [textlint-rule-ja-no-mixed-period](https://github.com/textlint-ja/textlint-rule-ja-no-mixed-period/ "textlint-rule-ja-no-mixed-period")
 
-#### [Constellation/structured-source](https://github.com/Constellation/structured-source "Constellation/structured-source")
+#### [textlint/structured-source](https://github.com/textlint/structured-source)
 
 Provides StructuredSource and functionality for converting range and loc vice versa.
 
 #### [Unist node utilties](https://github.com/syntax-tree/unist "Unist node utilties")
 
 [Unist](https://github.com/syntax-tree/unist "Unist") is Universal Syntax Tree.
-[TxtAST interface](https://github.com/textlint/textlint/blob/master/docs/txtnode.md "TxtAST interface") of textlint have a minimum of compatibility for unist.
+[TxtAST](https://github.com/textlint/textlint/blob/master/docs/txtnode.md "TxtAST interface") of textlint has a minimum of compatibility for unist.
 
 Maybe, Unist node utilties can used in textlint's rule.
 
