@@ -151,9 +151,13 @@ Check doubled spaces.
 
 Avoid adding duplicated suffix word for Acronyms and Abbreviations.
 
-### [textlint-rule-aws-service-name](https://github.com/bun913/textlint-rule-aws-service-name)
+#### [textlint-rule-aws-service-name](https://github.com/bun913/textlint-rule-aws-service-name)
 
 This rule check AWS product names.
+
+#### [@kmuto/textlint-rule-kmu-termcheck](https://github.com/kmuto/textlint-rule-kmu-termcheck)
+
+The rule for checking for service and product name notation errors using `didyoumean`.
 
 ----
 
