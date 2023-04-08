@@ -609,6 +609,10 @@ Related rules
 
 - [textlint-rule-ja-no-mixed-period](https://github.com/textlint-ja/textlint-rule-ja-no-mixed-period/ "textlint-rule-ja-no-mixed-period")
 
+#### [textlint-rule-chunk-size](https://github.com/hoffination/textlint-rule-chunk-size)
+
+Check if the text between two delimiters exceeds a desired length.
+
 #### [textlint/structured-source](https://github.com/textlint/structured-source)
 
 Provides StructuredSource and functionality for converting range and loc vice versa.
