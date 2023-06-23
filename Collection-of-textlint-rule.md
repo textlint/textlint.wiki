@@ -406,6 +406,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 教育漢字であることをチェックするtextlintルール
 
+#### [textlint-rule-ja-allowed-kanji](https://github.com/matori/textlint-rule-ja-allowed-kanji)
+
+許可した漢字を使っているかチェックするtextlintルール
+
 #### [textlint-rule-jis-charset](https://github.com/lostandfound/textlint-rule-jis-charset)
 
 文章の中でJIS X 0213:2004（JIS2004）範囲外の文字が使われていると検出します。検出された文字は一部の電子書籍のリーディングシステムで表示ができないため注意が必要です。
