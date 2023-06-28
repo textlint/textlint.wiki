@@ -77,6 +77,10 @@ Check spelling using [SJSJ(Simplified JavaScript Jargon)](https://github.com/Hug
 
 Check if all links are available or not.
 
+#### [textlint-rule-alive-link](https://github.com/fengma1992/textlint-rule-alive-link "fengma1992/textlint-rule-alive-link: textlint rule to check if all links are alive.")
+
+Check if all links are available or not. Much more faster than `textlint-rule-no-dead-link` and more options provided.
+
 #### ✔[textlint-rule-editorconfig](https://github.com/arrowrowe/textlint-rule-editorconfig "arrowrowe/textlint-rule-editorconfig")
 
 Check if all files follow [EditorConfig](http://editorconfig.org/)'s configurations.
