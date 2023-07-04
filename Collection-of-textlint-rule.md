@@ -442,6 +442,11 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 检测是否使用了指定的全角或半角括号。可配置三种规则：一律使用全角、一律使用半角、括号内有中文时全角否则半角。
 
+#### ✔[textlint-rule-terminology-zh](https://github.com/fengma1992/textlint-rule-terminology-zh)
+
+Check and fix terms, brands and technologies spelling in your tech writing in Chinese and English.
+检测并修复中英文混写技术文档中的术语、品牌、技术名词的拼写。
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
