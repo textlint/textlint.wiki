@@ -109,6 +109,10 @@ Check and fix correct terms spelling.
 
 Check with or without period in list item.
 
+#### ✔[textlint-rule-period-in-header](https://github.com/ohakutsu/textlint-rule-period-in-header)
+
+Check with or without period in header.
+
 #### ✔[textlint-rule-no-nfd](https://github.com/azu/textlint-rule-no-nfd "textlint-rule-no-nfd")
 > Disallow to use NFD well-known as UTF8-MAC
 
