@@ -163,6 +163,10 @@ Avoid adding duplicated suffix word for Acronyms and Abbreviations.
 
 This rule checks AWS product names.
 
+#### [textlint-rule-gc-product-name](https://github.com/danishi/textlint-rule-gc-product-name)
+
+This rule checks Google Cloud product names.
+
 #### [@kmuto/textlint-rule-kmu-termcheck](https://github.com/kmuto/textlint-rule-kmu-termcheck)
 
 The rule for checking for service and product name notation errors using `didyoumean`.
