@@ -442,6 +442,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 「ええと」「あの」「まあ」などのフィラー（つなぎ表現）を禁止するtextlintルール
 
+#### ✔[textlint-rule-ja-overlooked-typo](https://github.com/GunseiKPaseri/textlint-rule-ja-overlooked-typo)
+
+「ス二－カー」等の形が同じで見逃しそうなタイプミスを検出します。
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
