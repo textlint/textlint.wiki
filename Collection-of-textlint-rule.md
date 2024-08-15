@@ -444,7 +444,7 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 #### ✔[textlint-rule-ja-overlooked-typo](https://github.com/GunseiKPaseri/textlint-rule-ja-overlooked-typo)
 
-「ス二－カー」等の形が同じで見逃しそうなタイプミスを検出します。
+「ス二ーカー」等の形が同じで見逃しそうなタイプミスを検出します。
 
 ----
 
