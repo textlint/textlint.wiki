@@ -65,6 +65,10 @@ Limit maximum comma(,) count in a sentence.
 
 Disallow exclamation and question marks.
 
+#### [textlint-rule-allowed-uris](https://github.com/lumirlumir/npm-textlint-rule-allowed-uris)
+
+Check allowed or disallowed URI(URL)s in links and images of Markdown(`.md`, `.mdx`).
+
 #### [textlint-rule-ng-word](https://www.npmjs.com/package/textlint-rule-ng-word "textlint-rule-ng-word")
 
 Check NG words. Set NG words to options.
