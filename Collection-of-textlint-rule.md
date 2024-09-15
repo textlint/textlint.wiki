@@ -25,6 +25,7 @@ Note: ✔ is fixable mark. Some rules are fixable using the `--fix` command line
     - [English](#rules-english)
     - [Japanese](#rules-japanese)
     - [Chinese](#rules-chinese)
+    - [Arabic](#rules-arabic)
 - [Rule Preset List](#rule-preset-list)
     - [English](#rule-presets-english)
     - [Japanese](#rule-presets-japanese)
@@ -178,6 +179,22 @@ The rule for checking for service and product name notation errors using `didyou
 #### [textlint-rule-azure-product-name](https://github.com/dora56/textlint-rule-azure-product-name)
 
 This rule checks the Azure product name.
+
+#### [textlint-rule-header-levels](https://github.com/aborazmeh/textlint-rule-header-levels)
+
+Specify the least and most allowed header levels.
+
+#### [textlint-rule-no-bold-paragraph](https://github.com/aborazmeh/textlint-rule-no-bold-paragraph)
+
+Sometimes fully-bolded paragraphs used as headers, this rule finds these paragraphs.
+
+#### ✔[textlint-rule-numeral-systems](https://github.com/aborazmeh/textlint-rule-numeral-systems)
+
+Unify the usage of Arabic, Arabic-Indic and Farsi numbers in a single text.
+
+#### ✔[textlint-rule-no-curly-quotes](https://github.com/aborazmeh/textlint-rule-no-curly-quotes)
+
+Prevents the usage of curly quotation marks (`“` or `‘`), and replace them to normal ascii ones (`"` and `'`).
 
 ----
 
@@ -466,6 +483,34 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 Check and fix terms, brands and technologies spelling in your tech writing in Chinese and English.
 检测并修复中英文混写技术文档中的术语、品牌、技术名词的拼写。
+
+----
+
+<sub>[⇧ back to top](#contents)</sub>
+
+---
+
+### Rules: Arabic
+
+#### ✔[textlint-rule-no-mixed-punctuations](https://github.com/aborazmeh/textlint-rule-no-mixed-punctuations)
+
+Prevents the mixing of LTR and RTL punctuations.
+
+#### ✔[textlint-rule-arabic-diacritics](https://github.com/aborazmeh/textlint-rule-arabic-diacritics)
+
+Check for Arabic diacritics (Tashkeel) issues.
+
+#### ✔[textlint-rule-no-kasheeda](https://github.com/aborazmeh/textlint-rule-no-kasheeda)
+
+Prevents the usage of kasheeda (or Tatweel in Arabic) `ـ` `U+0640` symbol in languages like Arabic and Farsi.
+
+#### ✔[textlint-rule-arabic-letter-forms](https://github.com/aborazmeh/textlint-rule-arabic-letter-forms)
+
+Finds strict forms of letters (isolated, initial, medial, final) and normalizes them.
+
+#### ✔[textlint-rule-no-isolated-waw](https://github.com/aborazmeh/textlint-rule-no-isolated-waw)
+
+Ensures that the Arabic conjunction waw is properly connected to the following word and not written in isolation.
 
 ----
 
