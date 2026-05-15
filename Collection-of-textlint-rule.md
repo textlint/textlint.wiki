@@ -270,6 +270,10 @@ A textlint rule to check English spelling. The dictionary is included.
 
 Check if the text between two delimiters exceeds a desired length.
 
+#### ✔[textlint-rule-ukraine](https://github.com/damian-buho/textlint-rule-ukraine)
+
+A textlint rule that detects russified spellings of Ukrainian geographical and personal names.
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
