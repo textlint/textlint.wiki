@@ -206,7 +206,7 @@ Prevents the usage of curly quotation marks (`“` or `‘`), and replace them t
 
 #### [@a11yfred/textlint-rule-neighbor](<https://github.com/a11yfred/neighbor/tree/main/packages/textlint "a11yfred/neighbor: textlint rules for accessibility and inclusive language">)
 
-[A11yFred](https://a11yfred.app) helps you find exclusionary language, ableist terms, metaphors, complex idioms, and ensures your copy meets WCAG accessibility guidelines.
+[A11yFred neighbor](https://github.com/a11yfred/neighbor/) helps you find exclusionary language, ableist terms, metaphors, complex idioms, and ensures your copy meets WCAG accessibility guidelines.
 
 #### [textlint-rule-unexpanded-acronym](https://github.com/azu/textlint-rule-unexpanded-acronym "textlint-rule-unexpanded-acronym")
 
