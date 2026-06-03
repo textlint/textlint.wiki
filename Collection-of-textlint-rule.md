@@ -530,7 +530,9 @@ Ensures that the Arabic conjunction waw is properly connected to the following w
 
 ### Rule Presets: English
 
-- [ ] Welcome to Pull Request
+#### [slopless](https://github.com/seochecks-ai/slopless)
+
+Give it to your writing agent and it stops handing you AI-slop prose. Slopless is a deterministic linter - a textlint preset and a zero-config CLI - that flags the LLM tells (hollow framing, fake contrasts, hedging, em-dash tics, vacuous closers, and many more) so the agent rewrites until the text reads human. No model calls, no API key. Enable with `"preset-slopless": true`, or run `npx slopless`.
 
 ----
 
