@@ -669,7 +669,7 @@ Scaffolding command line tool.
 It create textlint rule project with no configuration.
 It is similar with [create-react-app](https://github.com/facebookincubator/create-react-app).
 
-#### [textlint/textlint-scripts](https://github.com/textlint/textlint-scripts)
+#### [textlint/textlint-scripts](https://github.com/textlint/textlint/tree/master/packages/textlint-scripts)
 
 textlint npm-run-scripts CLI help to create textlint rule.
 It contains build and test scripts.
