@@ -475,6 +475,10 @@ IMEの入力ミスによるtypoなど不自然なアルファベットを指摘�
 
 「ス二ーカー」等の形が同じで見逃しそうなタイプミスを検出します。
 
+#### ✔[textlint-rule-ja-hiraku](https://github.com/akiomik/textlint-rule-ja-hiraku)
+
+漢字を「ひらく」ためのtextlintルール
+
 ----
 
 <sub>[⇧ back to top](#contents)</sub>
